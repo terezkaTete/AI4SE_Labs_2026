@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "ai4se-labs": {
+      "type": "stdio",
+      "command": "uv",
+      "args": ["run", "--script", "Week_08_Dissecting/Task_7/server.py"]
+    }
+  }
+}
