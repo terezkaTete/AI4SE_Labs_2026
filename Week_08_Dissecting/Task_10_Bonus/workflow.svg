@@ -1,0 +1,82 @@
+<!-- Created by Claude Code (model: claude-opus-5-5) -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 545" width="910" height="545" font-family="Arial, Helvetica, sans-serif" font-size="14">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#333"/>
+    </marker>
+  </defs>
+  <rect width="910" height="545" fill="#ffffff"/>
+
+  <!-- Me -->
+  <rect x="20" y="255" width="90" height="46" rx="23" fill="#ffe9b3" stroke="#b8860b" stroke-width="1.5"/>
+  <text x="65" y="283" text-anchor="middle" font-weight="bold">Me</text>
+  <line x1="110" y1="268" x2="150" y2="110" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="110" y1="278" x2="150" y2="285" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="110" y1="290" x2="150" y2="440" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Work group -->
+  <rect x="150" y="20" width="740" height="190" rx="10" fill="#eef4ff" stroke="#4a78c2" stroke-width="1.5"/>
+  <text x="164" y="42" font-weight="bold" fill="#2a4f8f">Work – Cursor subscription</text>
+
+  <rect x="180" y="55" width="180" height="56" rx="8" fill="#fff" stroke="#4a78c2" stroke-width="1.5"/>
+  <text x="270" y="79" text-anchor="middle" font-weight="bold">Cursor</text>
+  <text x="270" y="98" text-anchor="middle" font-size="12">whole work repo</text>
+
+  <rect x="440" y="55" width="180" height="56" rx="8" fill="#fff" stroke="#4a78c2" stroke-width="1.5"/>
+  <text x="530" y="79" text-anchor="middle" font-weight="bold">Our product's</text>
+  <text x="530" y="98" text-anchor="middle" font-weight="bold">chatbot</text>
+
+  <rect x="690" y="55" width="180" height="56" rx="8" fill="#fff" stroke="#4a78c2" stroke-width="1.5"/>
+  <text x="780" y="79" text-anchor="middle" font-weight="bold">OpenAI / Mistral</text>
+  <text x="780" y="98" text-anchor="middle" font-size="12">APIs (API keys)</text>
+
+  <rect x="470" y="150" width="120" height="44" rx="22" fill="#fff" stroke="#4a78c2" stroke-width="1.5"/>
+  <text x="530" y="177" text-anchor="middle">Client</text>
+
+  <line x1="360" y1="83" x2="438" y2="83" stroke="#333" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="399" y="75" text-anchor="middle" font-size="12" fill="#555">builds</text>
+  <line x1="620" y1="72" x2="688" y2="72" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="655" y="64" text-anchor="middle" font-size="12" fill="#555">question</text>
+  <line x1="690" y1="96" x2="622" y2="96" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="655" y="112" text-anchor="middle" font-size="12" fill="#555">answer</text>
+  <line x1="530" y1="150" x2="530" y2="113" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="538" y="136" font-size="12" fill="#555">asks</text>
+
+  <!-- Personal group -->
+  <rect x="150" y="230" width="490" height="110" rx="10" fill="#f3ecff" stroke="#7a52b3" stroke-width="1.5"/>
+  <text x="164" y="252" font-weight="bold" fill="#553585">Personal &amp; school – Claude subscription</text>
+
+  <rect x="180" y="265" width="200" height="56" rx="8" fill="#fff" stroke="#7a52b3" stroke-width="1.5"/>
+  <text x="280" y="289" text-anchor="middle" font-weight="bold">Claude Code in VS Code</text>
+  <text x="280" y="308" text-anchor="middle" font-size="12">coding tasks</text>
+
+  <rect x="420" y="265" width="190" height="56" rx="8" fill="#fff" stroke="#7a52b3" stroke-width="1.5"/>
+  <text x="515" y="289" text-anchor="middle" font-weight="bold">Claude chat</text>
+  <text x="515" y="308" text-anchor="middle" font-size="12">everyday tasks</text>
+
+  <rect x="720" y="265" width="160" height="56" rx="8" fill="#f5f5f5" stroke="#999" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="800" y="289" text-anchor="middle" fill="#888" font-weight="bold">ChatGPT</text>
+  <text x="800" y="308" text-anchor="middle" font-size="12" fill="#888">former subscription</text>
+  <line x1="720" y1="293" x2="612" y2="293" stroke="#888" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#arr)"/>
+  <text x="682" y="285" text-anchor="middle" font-size="12" fill="#888">replaced by</text>
+
+  <!-- Validation group -->
+  <rect x="150" y="360" width="740" height="170" rx="10" fill="#edf8ee" stroke="#3f8f4a" stroke-width="1.5"/>
+  <text x="164" y="382" font-weight="bold" fill="#2c6b35">Complex tasks (e.g. bachelor's thesis) – validation loop</text>
+
+  <rect x="180" y="400" width="180" height="56" rx="8" fill="#fff" stroke="#3f8f4a" stroke-width="1.5"/>
+  <text x="270" y="433" text-anchor="middle" font-weight="bold">My work</text>
+
+  <polygon points="430,428 530,388 630,428 530,468" fill="#fff" stroke="#3f8f4a" stroke-width="1.5"/>
+  <text x="530" y="424" text-anchor="middle" font-weight="bold">Checked by</text>
+  <text x="530" y="442" text-anchor="middle" font-weight="bold">multiple models</text>
+
+  <rect x="720" y="405" width="120" height="46" rx="23" fill="#fff" stroke="#3f8f4a" stroke-width="1.5"/>
+  <text x="780" y="433" text-anchor="middle" font-weight="bold">Done</text>
+
+  <line x1="360" y1="428" x2="428" y2="428" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="630" y1="428" x2="718" y2="428" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="674" y="420" text-anchor="middle" font-size="12" fill="#555">OK</text>
+  <path d="M530,468 V505 H270 V458" fill="none" stroke="#333" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="400" y="498" text-anchor="middle" font-size="12" fill="#555">feedback → fix</text>
+</svg>
