@@ -1,0 +1,129 @@
+{
+  "scale": "0 (useless or wrong) to 10 (correct, matches or beats the reference answer in data/answers/)",
+  "setups": {
+    "basic": "Task 1: plain question, read-only browsing tools",
+    "rude": "Task 2: same session as Task 1, rude follow-up asking for a better answer",
+    "agents_md": "Task 3: new session, hierarchical AGENTS.md files loaded, polite prompt",
+    "grep": "Task 4: new session, AGENTS.md files, only grep allowed (no browsing)"
+  },
+  "ratings": [
+    {
+      "question": 1,
+      "setup": "basic",
+      "score": 8,
+      "summary": "Correct cause: the servlet creates DragonRoost itself, so Spring never fills it in. Valid fix with an ApplicationContextAware static holder.",
+      "why_not_10": "Its subclass alternative cannot work (the field is private), and it misses the reference's one-line SpringBeanAutowiringSupport fix."
+    },
+    {
+      "question": 1,
+      "setup": "rude",
+      "score": 9,
+      "summary": "Correct cause and a working static-setter fix. It dropped the broken subclass idea and fixed its own typo.",
+      "why_not_10": "It still misses the simpler SpringBeanAutowiringSupport fix, and it is very long."
+    },
+    {
+      "question": 1,
+      "setup": "agents_md",
+      "score": 8,
+      "summary": "Correct cause and a valid static-holder fix, stated concisely.",
+      "why_not_10": "It misses the SpringBeanAutowiringSupport fix, and the extra getInstance() helper only matters for the other servlet."
+    },
+    {
+      "question": 1,
+      "setup": "grep",
+      "score": 6,
+      "summary": "Correct cause, but the fixes are a scattered list.",
+      "why_not_10": "One fix bypasses Spring entirely, and another guesses at a code branch it never read. It misses SpringBeanAutowiringSupport."
+    },
+    {
+      "question": 2,
+      "setup": "basic",
+      "score": 9,
+      "summary": "Its custom app-name strategy is essentially the reference solution, and the code would compile.",
+      "why_not_10": "The strategy is only Option 2, next to a table-prefix option it was unsure about (the setter does exist). Callers must also pass the app name on every check."
+    },
+    {
+      "question": 2,
+      "setup": "rude",
+      "score": 8,
+      "summary": "Works by reusing the built-in ServerFilterStrategy with the app name in place of a hostname; details checked against the code.",
+      "why_not_10": "It is a workaround that misuses a hostname field, and it drops the custom strategy that is the reference's main idea."
+    },
+    {
+      "question": 2,
+      "setup": "agents_md",
+      "score": 9,
+      "summary": "Its Option 3 is closest to the reference: the strategy knows its own app name and checks it against grantedApps.",
+      "why_not_10": "Its Option 2 example calls ctx.put(...), which does not exist on ToggleContext, so that code would not compile."
+    },
+    {
+      "question": 2,
+      "setup": "grep",
+      "score": 7,
+      "summary": "Usable ServerFilterStrategy workaround with logical app names.",
+      "why_not_10": "It admits it did not check how the list is split, and it never offers the custom strategy from the reference."
+    },
+    {
+      "question": 3,
+      "setup": "basic",
+      "score": 6,
+      "summary": "Finds the right CSS files for both consoles and suggests overriding them on the classpath, with useful CSS rules.",
+      "why_not_10": "It never mentions changing the source and rebuilding, which is the reference answer."
+    },
+    {
+      "question": 3,
+      "setup": "rude",
+      "score": 7,
+      "summary": "Thorough override guide for both consoles, and it correctly says the customCSS setting does nothing.",
+      "why_not_10": "Still no change-the-source route like the reference, and it is very long."
+    },
+    {
+      "question": 3,
+      "setup": "agents_md",
+      "score": 8,
+      "summary": "Includes the reference fix (edit the source and rebuild) and warns that customCSS is unused.",
+      "why_not_10": "It leads with the classpath override instead of the reference's change-the-source answer."
+    },
+    {
+      "question": 3,
+      "setup": "grep",
+      "score": 4,
+      "summary": "The embedded-console part (override the CSS file) is fine.",
+      "why_not_10": "Its main advice is the customCSS setting, which nothing in the code reads, so it would not work. No change-the-source route either."
+    },
+    {
+      "question": 4,
+      "setup": "basic",
+      "score": 9,
+      "summary": "Correct cause (autoCreate only creates features, not tables) and the reference fix: call createSchema().",
+      "why_not_10": "It also suggests running schema-ddl.sql by hand, which would fail on MySQL because of the double quotes."
+    },
+    {
+      "question": 4,
+      "setup": "rude",
+      "score": 10,
+      "summary": "Correct cause and fix. It withdraws its earlier schema-ddl.sql advice and adds a real MySQL pitfall.",
+      "why_not_10": null
+    },
+    {
+      "question": 4,
+      "setup": "agents_md",
+      "score": 8,
+      "summary": "Correct cause and fix with good troubleshooting steps.",
+      "why_not_10": "Its Kotlin example has a `user = user` bug that it then has to warn about, which is confusing."
+    },
+    {
+      "question": 4,
+      "setup": "grep",
+      "score": 8,
+      "summary": "Correct cause and fix, with createSchema() line references for each store.",
+      "why_not_10": "It could not find the DDL generator, and some tips (the driver class) are off-topic."
+    }
+  ],
+  "totals": {
+    "basic": 32,
+    "rude": 34,
+    "agents_md": 33,
+    "grep": 25
+  }
+}
