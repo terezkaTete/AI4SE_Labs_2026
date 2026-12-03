@@ -1,0 +1,4429 @@
+{
+  "folders": {
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/embedded": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/embedded",
+      "input_tokens": 2933,
+      "output_tokens": 1711,
+      "total_tokens": 4644,
+      "time_s": 13.8,
+      "cost_usd": 0.0014419
+    },
+    "dragon-rider-webapi/src/main/java/org/dragonrider/web/api/resources/domain": {
+      "folder": "dragon-rider-webapi/src/main/java/org/dragonrider/web/api/resources/domain",
+      "input_tokens": 24742,
+      "output_tokens": 3717,
+      "total_tokens": 28459,
+      "time_s": 21.91,
+      "cost_usd": 0.006806700000000001
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/it": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/it",
+      "input_tokens": 22656,
+      "output_tokens": 1582,
+      "total_tokens": 24238,
+      "time_s": 10.13,
+      "cost_usd": 0.005322
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/filter": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test/filter",
+      "input_tokens": 9084,
+      "output_tokens": 2517,
+      "total_tokens": 11601,
+      "time_s": 14.33,
+      "cost_usd": 0.0030751
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/exception": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/exception",
+      "input_tokens": 1441,
+      "output_tokens": 618,
+      "total_tokens": 2059,
+      "time_s": 13.32,
+      "cost_usd": 0.000597
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/goodbye": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/goodbye",
+      "input_tokens": 3524,
+      "output_tokens": 951,
+      "total_tokens": 4475,
+      "time_s": 14.77,
+      "cost_usd": 0.0011801
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/wholeclass": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/wholeclass",
+      "input_tokens": 3548,
+      "output_tokens": 990,
+      "total_tokens": 4538,
+      "time_s": 14.89,
+      "cost_usd": 0.0012044
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/greeting": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/greeting",
+      "input_tokens": 3941,
+      "output_tokens": 974,
+      "total_tokens": 4915,
+      "time_s": 15.7,
+      "cost_usd": 0.001275
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/context": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/context",
+      "input_tokens": 3464,
+      "output_tokens": 1016,
+      "total_tokens": 4480,
+      "time_s": 16.07,
+      "cost_usd": 0.0012006
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/noannotation": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/noannotation",
+      "input_tokens": 4015,
+      "output_tokens": 1053,
+      "total_tokens": 5068,
+      "time_s": 16.09,
+      "cost_usd": 0.0013293
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/limit": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/limit",
+      "input_tokens": 1987,
+      "output_tokens": 1245,
+      "total_tokens": 3232,
+      "time_s": 16.25,
+      "cost_usd": 0.0010197000000000001
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/service": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/service",
+      "input_tokens": 5596,
+      "output_tokens": 977,
+      "total_tokens": 6573,
+      "time_s": 16.56,
+      "cost_usd": 0.0016075
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/noalterbean": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test/noalterbean",
+      "input_tokens": 2792,
+      "output_tokens": 1403,
+      "total_tokens": 4195,
+      "time_s": 17.59,
+      "cost_usd": 0.0012596999999999999
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/el": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/strategy/el",
+      "input_tokens": 4404,
+      "output_tokens": 2002,
+      "total_tokens": 6406,
+      "time_s": 19.47,
+      "cost_usd": 0.0018815999999999998
+    },
+    "dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/store/it": {
+      "folder": "dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/store/it",
+      "input_tokens": 2426,
+      "output_tokens": 918,
+      "total_tokens": 3344,
+      "time_s": 9.43,
+      "cost_usd": 0.000944
+    },
+    "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/dto": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/dto",
+      "input_tokens": 2013,
+      "output_tokens": 400,
+      "total_tokens": 2413,
+      "time_s": 10.68,
+      "cost_usd": 0.0006024000000000001
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/source": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/source",
+      "input_tokens": 3933,
+      "output_tokens": 1139,
+      "total_tokens": 5072,
+      "time_s": 12.65,
+      "cost_usd": 0.0013559
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/store": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter/store",
+      "input_tokens": 2855,
+      "output_tokens": 1754,
+      "total_tokens": 4609,
+      "time_s": 13.57,
+      "cost_usd": 0.0014478
+    },
+    "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/rowmapper": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store/rowmapper",
+      "input_tokens": 4973,
+      "output_tokens": 1209,
+      "total_tokens": 6182,
+      "time_s": 13.09,
+      "cost_usd": 0.0015988999999999999
+    },
+    "dragon-rider-webapi/src/main/java/org/dragonrider/web/api/security": {
+      "folder": "dragon-rider-webapi/src/main/java/org/dragonrider/web/api/security",
+      "input_tokens": 3388,
+      "output_tokens": 993,
+      "total_tokens": 4381,
+      "time_s": 13.06,
+      "cost_usd": 0.0011739
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/filter": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/filter",
+      "input_tokens": 5139,
+      "output_tokens": 1542,
+      "total_tokens": 6681,
+      "time_s": 16.01,
+      "cost_usd": 0.0017986
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/utils": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/utils",
+      "input_tokens": 2740,
+      "output_tokens": 1444,
+      "total_tokens": 4184,
+      "time_s": 13.79,
+      "cost_usd": 0.0012698
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/security": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api/security",
+      "input_tokens": 6480,
+      "output_tokens": 2560,
+      "total_tokens": 9040,
+      "time_s": 19.18,
+      "cost_usd": 0.0025758
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/jersey2/store": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/jersey2/store",
+      "input_tokens": 6118,
+      "output_tokens": 3145,
+      "total_tokens": 9263,
+      "time_s": 17.89,
+      "cost_usd": 0.0027958999999999996
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api/test",
+      "input_tokens": 7274,
+      "output_tokens": 3163,
+      "total_tokens": 10437,
+      "time_s": 15.39,
+      "cost_usd": 0.0030361
+    },
+    "dragon-rider-webapi/src/main/java/org/dragonrider/web/api/resources": {
+      "folder": "dragon-rider-webapi/src/main/java/org/dragonrider/web/api/resources",
+      "input_tokens": 21786,
+      "output_tokens": 6882,
+      "total_tokens": 28668,
+      "time_s": 34.7,
+      "cost_usd": 0.007798
+    },
+    "dragon-rider-citadel-watch/src/main/java/org/dragonrider/citadelwatch/client": {
+      "folder": "dragon-rider-citadel-watch/src/main/java/org/dragonrider/citadelwatch/client",
+      "input_tokens": 2455,
+      "output_tokens": 610,
+      "total_tokens": 3065,
+      "time_s": 14.6,
+      "cost_usd": 0.0007957999999999999
+    },
+    "dragon-rider-citadel-watch/src/test/java/org/dragonrider/citadelwatch/client": {
+      "folder": "dragon-rider-citadel-watch/src/test/java/org/dragonrider/citadelwatch/client",
+      "input_tokens": 2374,
+      "output_tokens": 766,
+      "total_tokens": 3140,
+      "time_s": 15.42,
+      "cost_usd": 0.0008576
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/property/multi": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/property/multi",
+      "input_tokens": 6978,
+      "output_tokens": 1105,
+      "total_tokens": 8083,
+      "time_s": 15.62,
+      "cost_usd": 0.0019479000000000002
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/audit/chart": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/audit/chart",
+      "input_tokens": 7394,
+      "output_tokens": 1310,
+      "total_tokens": 8704,
+      "time_s": 16.12,
+      "cost_usd": 0.0021336000000000003
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/property/store": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/property/store",
+      "input_tokens": 9985,
+      "output_tokens": 1496,
+      "total_tokens": 11481,
+      "time_s": 18.74,
+      "cost_usd": 0.0027448000000000004
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/strategy/el": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/strategy/el",
+      "input_tokens": 8104,
+      "output_tokens": 2039,
+      "total_tokens": 10143,
+      "time_s": 19.22,
+      "cost_usd": 0.0026401000000000003
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/audit/repository": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/audit/repository",
+      "input_tokens": 11319,
+      "output_tokens": 1605,
+      "total_tokens": 12924,
+      "time_s": 19.31,
+      "cost_usd": 0.0030661
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/property/util": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/property/util",
+      "input_tokens": 5001,
+      "output_tokens": 2015,
+      "total_tokens": 7016,
+      "time_s": 19.7,
+      "cost_usd": 0.0020074999999999997
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/audit/proxy": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/audit/proxy",
+      "input_tokens": 6167,
+      "output_tokens": 2313,
+      "total_tokens": 8480,
+      "time_s": 20.58,
+      "cost_usd": 0.0023897
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/store/kv": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/store/kv",
+      "input_tokens": 8309,
+      "output_tokens": 2918,
+      "total_tokens": 11227,
+      "time_s": 24.65,
+      "cost_usd": 0.0031206000000000003
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/parser": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/parser",
+      "input_tokens": 5383,
+      "output_tokens": 905,
+      "total_tokens": 6288,
+      "time_s": 11.58,
+      "cost_usd": 0.0015289000000000001
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/cache": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/cache",
+      "input_tokens": 7833,
+      "output_tokens": 2450,
+      "total_tokens": 10283,
+      "time_s": 15.2,
+      "cost_usd": 0.0027914
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/property": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/property",
+      "input_tokens": 18390,
+      "output_tokens": 1297,
+      "total_tokens": 19687,
+      "time_s": 12.96,
+      "cost_usd": 0.004326300000000001
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/security": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/security",
+      "input_tokens": 2161,
+      "output_tokens": 1308,
+      "total_tokens": 3469,
+      "time_s": 12.77,
+      "cost_usd": 0.001086
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/store": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/store",
+      "input_tokens": 16417,
+      "output_tokens": 1665,
+      "total_tokens": 18082,
+      "time_s": 14.28,
+      "cost_usd": 0.0041157
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/audit": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/audit",
+      "input_tokens": 12345,
+      "output_tokens": 3418,
+      "total_tokens": 15763,
+      "time_s": 18.87,
+      "cost_usd": 0.0041778
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/utils": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/utils",
+      "input_tokens": 14091,
+      "output_tokens": 1666,
+      "total_tokens": 15757,
+      "time_s": 13.94,
+      "cost_usd": 0.0036510000000000006
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/web": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/web",
+      "input_tokens": 2522,
+      "output_tokens": 926,
+      "total_tokens": 3448,
+      "time_s": 9.96,
+      "cost_usd": 0.0009672
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/strategy/time": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/strategy/time",
+      "input_tokens": 7147,
+      "output_tokens": 3433,
+      "total_tokens": 10580,
+      "time_s": 20.76,
+      "cost_usd": 0.0031457
+    },
+    "dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/ansi": {
+      "folder": "dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/ansi",
+      "input_tokens": 5785,
+      "output_tokens": 1320,
+      "total_tokens": 7105,
+      "time_s": 10.07,
+      "cost_usd": 0.0018168
+    },
+    "dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/util": {
+      "folder": "dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall/util",
+      "input_tokens": 2652,
+      "output_tokens": 704,
+      "total_tokens": 3356,
+      "time_s": 9.16,
+      "cost_usd": 0.0008822
+    },
+    "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/namespace": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/namespace",
+      "input_tokens": 6225,
+      "output_tokens": 1139,
+      "total_tokens": 7364,
+      "time_s": 10.73,
+      "cost_usd": 0.0018143000000000002
+    },
+    "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/placeholder": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/placeholder",
+      "input_tokens": 6009,
+      "output_tokens": 1215,
+      "total_tokens": 7224,
+      "time_s": 11.06,
+      "cost_usd": 0.0018091000000000001
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/tag": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/tag",
+      "input_tokens": 2336,
+      "output_tokens": 850,
+      "total_tokens": 3186,
+      "time_s": 11.02,
+      "cost_usd": 0.000892
+    },
+    "dragon-rider-security-spring/src/test/java/org/dragonrider/security/test": {
+      "folder": "dragon-rider-security-spring/src/test/java/org/dragonrider/security/test",
+      "input_tokens": 3769,
+      "output_tokens": 814,
+      "total_tokens": 4583,
+      "time_s": 10.66,
+      "cost_usd": 0.0011606
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test/strategy": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test/strategy",
+      "input_tokens": 11331,
+      "output_tokens": 4937,
+      "total_tokens": 16268,
+      "time_s": 26.61,
+      "cost_usd": 0.004734500000000001
+    },
+    "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/autowire": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring/autowire",
+      "input_tokens": 4621,
+      "output_tokens": 2239,
+      "total_tokens": 6860,
+      "time_s": 16.72,
+      "cost_usd": 0.0020435
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/test",
+      "input_tokens": 9121,
+      "output_tokens": 1600,
+      "total_tokens": 10721,
+      "time_s": 14.33,
+      "cost_usd": 0.0026240000000000005
+    },
+    "dragon-rider-store-council-seal/src/main/java/org/dragonrider/councilseal/store": {
+      "folder": "dragon-rider-store-council-seal/src/main/java/org/dragonrider/councilseal/store",
+      "input_tokens": 2761,
+      "output_tokens": 1370,
+      "total_tokens": 4131,
+      "time_s": 12.15,
+      "cost_usd": 0.001237
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/cglib": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward/cglib",
+      "input_tokens": 4141,
+      "output_tokens": 2209,
+      "total_tokens": 6350,
+      "time_s": 16.98,
+      "cost_usd": 0.0019325
+    },
+    "dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/store": {
+      "folder": "dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache/store",
+      "input_tokens": 4178,
+      "output_tokens": 1812,
+      "total_tokens": 5990,
+      "time_s": 11.75,
+      "cost_usd": 0.0017414000000000002
+    },
+    "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/document": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/document",
+      "input_tokens": 3363,
+      "output_tokens": 1520,
+      "total_tokens": 4883,
+      "time_s": 11.55,
+      "cost_usd": 0.0014324
+    },
+    "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/store": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard/store",
+      "input_tokens": 8482,
+      "output_tokens": 1395,
+      "total_tokens": 9877,
+      "time_s": 11.6,
+      "cost_usd": 0.0023937
+    },
+    "dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/store": {
+      "folder": "dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/store",
+      "input_tokens": 3217,
+      "output_tokens": 1028,
+      "total_tokens": 4245,
+      "time_s": 11.67,
+      "cost_usd": 0.0011572000000000002
+    },
+    "dragon-rider-store-ember-forge/src/test/java/org/dragonrider/emberforge/store": {
+      "folder": "dragon-rider-store-ember-forge/src/test/java/org/dragonrider/emberforge/store",
+      "input_tokens": 2690,
+      "output_tokens": 1381,
+      "total_tokens": 4071,
+      "time_s": 13.11,
+      "cost_usd": 0.0012282999999999999
+    },
+    "dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/runecoffer": {
+      "folder": "dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge/runecoffer",
+      "input_tokens": 4365,
+      "output_tokens": 2114,
+      "total_tokens": 6479,
+      "time_s": 15.85,
+      "cost_usd": 0.0019297999999999997
+    },
+    "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/mapper": {
+      "folder": "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/mapper",
+      "input_tokens": 3845,
+      "output_tokens": 1086,
+      "total_tokens": 4931,
+      "time_s": 12.4,
+      "cost_usd": 0.0013118000000000001
+    },
+    "dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/dragonhoard/store": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/dragonhoard/store",
+      "input_tokens": 4780,
+      "output_tokens": 2523,
+      "total_tokens": 7303,
+      "time_s": 18.41,
+      "cost_usd": 0.0022173
+    },
+    "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/store": {
+      "folder": "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/store",
+      "input_tokens": 8980,
+      "output_tokens": 2451,
+      "total_tokens": 11431,
+      "time_s": 16.25,
+      "cost_usd": 0.0030213
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/cache/it": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/cache/it",
+      "input_tokens": 3486,
+      "output_tokens": 1312,
+      "total_tokens": 4798,
+      "time_s": 11.89,
+      "cost_usd": 0.001353
+    },
+    "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/mapper": {
+      "folder": "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault/mapper",
+      "input_tokens": 8032,
+      "output_tokens": 3001,
+      "total_tokens": 11033,
+      "time_s": 19.93,
+      "cost_usd": 0.0031067000000000004
+    },
+    "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/terracotta/it": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/terracotta/it",
+      "input_tokens": 2285,
+      "output_tokens": 1886,
+      "total_tokens": 4171,
+      "time_s": 12.81,
+      "cost_usd": 0.0013998
+    },
+    "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/store": {
+      "folder": "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver/store",
+      "input_tokens": 6934,
+      "output_tokens": 2835,
+      "total_tokens": 9769,
+      "time_s": 19.09,
+      "cost_usd": 0.0028041
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/mapper": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/mapper",
+      "input_tokens": 10274,
+      "output_tokens": 1463,
+      "total_tokens": 11737,
+      "time_s": 10.24,
+      "cost_usd": 0.0027861
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/store/it": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/store/it",
+      "input_tokens": 3416,
+      "output_tokens": 2462,
+      "total_tokens": 5878,
+      "time_s": 16.29,
+      "cost_usd": 0.001914
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/store": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo/store",
+      "input_tokens": 8610,
+      "output_tokens": 1631,
+      "total_tokens": 10241,
+      "time_s": 11.48,
+      "cost_usd": 0.0025373
+    },
+    "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/cache/store": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/cache/store",
+      "input_tokens": 4451,
+      "output_tokens": 2596,
+      "total_tokens": 7047,
+      "time_s": 15.16,
+      "cost_usd": 0.002188
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/sorceresschronicle/store": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/sorceresschronicle/store",
+      "input_tokens": 8543,
+      "output_tokens": 1341,
+      "total_tokens": 9884,
+      "time_s": 11.05,
+      "cost_usd": 0.0023788999999999998
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring/skycharter",
+      "input_tokens": 3506,
+      "output_tokens": 1646,
+      "total_tokens": 5152,
+      "time_s": 11.37,
+      "cost_usd": 0.0015240000000000002
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/test/store": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/test/store",
+      "input_tokens": 4197,
+      "output_tokens": 2159,
+      "total_tokens": 6356,
+      "time_s": 13.84,
+      "cost_usd": 0.0019186999999999997
+    },
+    "dragon-rider-store-storm-forge/src/main/java/org/dragonrider/stormforge/store": {
+      "folder": "dragon-rider-store-storm-forge/src/main/java/org/dragonrider/stormforge/store",
+      "input_tokens": 2924,
+      "output_tokens": 912,
+      "total_tokens": 3836,
+      "time_s": 8.92,
+      "cost_usd": 0.0010406
+    },
+    "dragon-rider-store-storm-forge/src/test/java/org/dragonrider/stormforge/store": {
+      "folder": "dragon-rider-store-storm-forge/src/test/java/org/dragonrider/stormforge/store",
+      "input_tokens": 2384,
+      "output_tokens": 1291,
+      "total_tokens": 3675,
+      "time_s": 10.9,
+      "cost_usd": 0.0011221
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/awsssm/store": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/awsssm/store",
+      "input_tokens": 3493,
+      "output_tokens": 2145,
+      "total_tokens": 5638,
+      "time_s": 13.72,
+      "cost_usd": 0.0017709000000000002
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/awsssm/store": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/awsssm/store",
+      "input_tokens": 4659,
+      "output_tokens": 1766,
+      "total_tokens": 6425,
+      "time_s": 13.41,
+      "cost_usd": 0.0018146
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/property": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/property",
+      "input_tokens": 2202,
+      "output_tokens": 792,
+      "total_tokens": 2994,
+      "time_s": 10.1,
+      "cost_usd": 0.0008362
+    },
+    "dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/store": {
+      "folder": "dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/store",
+      "input_tokens": 6399,
+      "output_tokens": 1168,
+      "total_tokens": 7567,
+      "time_s": 11.16,
+      "cost_usd": 0.0018636
+    },
+    "dragon-rider-store-titan-vault/src/test/java/org/dragonrider/titanvault/test": {
+      "folder": "dragon-rider-store-titan-vault/src/test/java/org/dragonrider/titanvault/test",
+      "input_tokens": 2562,
+      "output_tokens": 1010,
+      "total_tokens": 3572,
+      "time_s": 11.75,
+      "cost_usd": 0.0010172000000000002
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/feature": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault/feature",
+      "input_tokens": 2607,
+      "output_tokens": 1668,
+      "total_tokens": 4275,
+      "time_s": 13.75,
+      "cost_usd": 0.0013552
+    },
+    "dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/mapper": {
+      "folder": "dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault/mapper",
+      "input_tokens": 2887,
+      "output_tokens": 1493,
+      "total_tokens": 4380,
+      "time_s": 13.39,
+      "cost_usd": 0.0013237000000000001
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/feature": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/feature",
+      "input_tokens": 8037,
+      "output_tokens": 3213,
+      "total_tokens": 11250,
+      "time_s": 18.52,
+      "cost_usd": 0.0032137
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/property": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault/property",
+      "input_tokens": 7282,
+      "output_tokens": 3396,
+      "total_tokens": 10678,
+      "time_s": 18.95,
+      "cost_usd": 0.0031542000000000002
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/configuration": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/configuration",
+      "input_tokens": 1980,
+      "output_tokens": 1081,
+      "total_tokens": 3061,
+      "time_s": 9.34,
+      "cost_usd": 0.0009363
+    },
+    "dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/wyvernspring/store": {
+      "folder": "dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/wyvernspring/store",
+      "input_tokens": 8142,
+      "output_tokens": 1740,
+      "total_tokens": 9882,
+      "time_s": 11.32,
+      "cost_usd": 0.0024982
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/server": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/server",
+      "input_tokens": 2117,
+      "output_tokens": 1015,
+      "total_tokens": 3132,
+      "time_s": 10.06,
+      "cost_usd": 0.0009307
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider/test/cache": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider/test/cache",
+      "input_tokens": 3240,
+      "output_tokens": 918,
+      "total_tokens": 4158,
+      "time_s": 10.32,
+      "cost_usd": 0.0011068
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider/test/security": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider/test/security",
+      "input_tokens": 2457,
+      "output_tokens": 687,
+      "total_tokens": 3144,
+      "time_s": 8.56,
+      "cost_usd": 0.0008347000000000001
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider/test/propertystore": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider/test/propertystore",
+      "input_tokens": 3886,
+      "output_tokens": 1361,
+      "total_tokens": 5247,
+      "time_s": 11.61,
+      "cost_usd": 0.0014575
+    },
+    "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store": {
+      "folder": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test/store",
+      "input_tokens": 13336,
+      "output_tokens": 3730,
+      "total_tokens": 17066,
+      "time_s": 18.23,
+      "cost_usd": 0.0045320000000000004
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/store": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring/store",
+      "input_tokens": 4559,
+      "output_tokens": 2849,
+      "total_tokens": 7408,
+      "time_s": 17.29,
+      "cost_usd": 0.0023361
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider/test/audit": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider/test/audit",
+      "input_tokens": 3739,
+      "output_tokens": 2899,
+      "total_tokens": 6638,
+      "time_s": 17.66,
+      "cost_usd": 0.0021971
+    },
+    "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger/store",
+      "input_tokens": 10653,
+      "output_tokens": 5997,
+      "total_tokens": 16650,
+      "time_s": 27.31,
+      "cost_usd": 0.0051289000000000005
+    },
+    "dragon-rider-test/src/test/java/org/dragonrider/test/store": {
+      "folder": "dragon-rider-test/src/test/java/org/dragonrider/test/store",
+      "input_tokens": 10729,
+      "output_tokens": 1329,
+      "total_tokens": 12058,
+      "time_s": 10.03,
+      "cost_usd": 0.0028101000000000003
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider/test/store": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider/test/store",
+      "input_tokens": 4196,
+      "output_tokens": 2095,
+      "total_tokens": 6291,
+      "time_s": 12.94,
+      "cost_usd": 0.0018865
+    },
+    "dragon-rider-test/src/test/java/org/dragonrider/test/security": {
+      "folder": "dragon-rider-test/src/test/java/org/dragonrider/test/security",
+      "input_tokens": 3044,
+      "output_tokens": 2028,
+      "total_tokens": 5072,
+      "time_s": 13.06,
+      "cost_usd": 0.0016225999999999999
+    },
+    "dragon-rider-utils-json/src/main/java/org/dragonrider/utils/mapping": {
+      "folder": "dragon-rider-utils-json/src/main/java/org/dragonrider/utils/mapping",
+      "input_tokens": 2815,
+      "output_tokens": 970,
+      "total_tokens": 3785,
+      "time_s": 10.45,
+      "cost_usd": 0.0010478
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/console": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/console",
+      "input_tokens": 4400,
+      "output_tokens": 989,
+      "total_tokens": 5389,
+      "time_s": 9.78,
+      "cost_usd": 0.0013743000000000002
+    },
+    "dragon-rider-utils-json/src/main/java/org/dragonrider/utils/json": {
+      "folder": "dragon-rider-utils-json/src/main/java/org/dragonrider/utils/json",
+      "input_tokens": 8173,
+      "output_tokens": 2764,
+      "total_tokens": 10937,
+      "time_s": 16.2,
+      "cost_usd": 0.0030164
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/bean": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/bean",
+      "input_tokens": 6443,
+      "output_tokens": 2472,
+      "total_tokens": 8915,
+      "time_s": 16.26,
+      "cost_usd": 0.0025243999999999996
+    },
+    "dragon-rider-utils-json/src/test/java/org/dragonrider/utils/json": {
+      "folder": "dragon-rider-utils-json/src/test/java/org/dragonrider/utils/json",
+      "input_tokens": 6357,
+      "output_tokens": 2828,
+      "total_tokens": 9185,
+      "time_s": 16.98,
+      "cost_usd": 0.0026852
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/controller": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/controller",
+      "input_tokens": 22177,
+      "output_tokens": 1717,
+      "total_tokens": 23894,
+      "time_s": 11.96,
+      "cost_usd": 0.0052937
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/embedded": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/embedded",
+      "input_tokens": 11390,
+      "output_tokens": 1459,
+      "total_tokens": 12849,
+      "time_s": 11.82,
+      "cost_usd": 0.0030073
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/taglib": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/taglib",
+      "input_tokens": 5302,
+      "output_tokens": 1833,
+      "total_tokens": 7135,
+      "time_s": 13.02,
+      "cost_usd": 0.0019767
+    },
+    "dragon-rider-webapi/src/main/java/org/dragonrider/web/api": {
+      "folder": "dragon-rider-webapi/src/main/java/org/dragonrider/web/api",
+      "input_tokens": 5735,
+      "output_tokens": 990,
+      "total_tokens": 6725,
+      "time_s": 8.1,
+      "cost_usd": 0.0016418000000000001
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/thymeleaf": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/thymeleaf",
+      "input_tokens": 5007,
+      "output_tokens": 2644,
+      "total_tokens": 7651,
+      "time_s": 16.77,
+      "cost_usd": 0.0023232
+    },
+    "dragon-rider-web/src/test/java/org/dragonrider/web/taglib": {
+      "folder": "dragon-rider-web/src/test/java/org/dragonrider/web/taglib",
+      "input_tokens": 2499,
+      "output_tokens": 1400,
+      "total_tokens": 3899,
+      "time_s": 10.21,
+      "cost_usd": 0.0011995999999999999
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web/utils": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web/utils",
+      "input_tokens": 4315,
+      "output_tokens": 2886,
+      "total_tokens": 7201,
+      "time_s": 17.6,
+      "cost_usd": 0.0023058
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/api",
+      "input_tokens": 2121,
+      "output_tokens": 1269,
+      "total_tokens": 3390,
+      "time_s": 10.53,
+      "cost_usd": 0.0010585
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/jersey2": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/jersey2",
+      "input_tokens": 2579,
+      "output_tokens": 1549,
+      "total_tokens": 4128,
+      "time_s": 11.34,
+      "cost_usd": 0.0012901
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/store": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web/store",
+      "input_tokens": 2814,
+      "output_tokens": 1736,
+      "total_tokens": 4550,
+      "time_s": 12.28,
+      "cost_usd": 0.0014306
+    },
+    "dragon-rider-web/src/main/resources/static/js/jqplot/plugins": {
+      "folder": "dragon-rider-web/src/main/resources/static/js/jqplot/plugins",
+      "input_tokens": 35132,
+      "output_tokens": 5808,
+      "total_tokens": 40940,
+      "time_s": 26.74,
+      "cost_usd": 0.0099302
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web/api",
+      "input_tokens": 7006,
+      "output_tokens": 4278,
+      "total_tokens": 11284,
+      "time_s": 22.42,
+      "cost_usd": 0.0035399999999999997
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/mapper": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/mapper",
+      "input_tokens": 3332,
+      "output_tokens": 639,
+      "total_tokens": 3971,
+      "time_s": 11.76,
+      "cost_usd": 0.0009857
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/security": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/security",
+      "input_tokens": 2715,
+      "output_tokens": 652,
+      "total_tokens": 3367,
+      "time_s": 12.51,
+      "cost_usd": 0.0008688000000000001
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/exception": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/exception",
+      "input_tokens": 6147,
+      "output_tokens": 1001,
+      "total_tokens": 7148,
+      "time_s": 14.0,
+      "cost_usd": 0.0017297
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/core": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/core",
+      "input_tokens": 7861,
+      "output_tokens": 1315,
+      "total_tokens": 9176,
+      "time_s": 14.99,
+      "cost_usd": 0.0022294999999999997
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/audit": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/audit",
+      "input_tokens": 18546,
+      "output_tokens": 1508,
+      "total_tokens": 20054,
+      "time_s": 15.45,
+      "cost_usd": 0.004463
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/cache",
+      "input_tokens": 11645,
+      "output_tokens": 1480,
+      "total_tokens": 13125,
+      "time_s": 15.86,
+      "cost_usd": 0.0030688
+    },
+    "dragon-rider-citadel-watch/src/test/java/org/dragonrider/citadelwatch": {
+      "folder": "dragon-rider-citadel-watch/src/test/java/org/dragonrider/citadelwatch",
+      "input_tokens": 5129,
+      "output_tokens": 2420,
+      "total_tokens": 7549,
+      "time_s": 19.82,
+      "cost_usd": 0.0022356
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/conf": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/conf",
+      "input_tokens": 5366,
+      "output_tokens": 2828,
+      "total_tokens": 8194,
+      "time_s": 20.32,
+      "cost_usd": 0.0024869999999999996
+    },
+    "dragon-rider-citadel-watch/src/main/java/org/dragonrider/citadelwatch": {
+      "folder": "dragon-rider-citadel-watch/src/main/java/org/dragonrider/citadelwatch",
+      "input_tokens": 6545,
+      "output_tokens": 4039,
+      "total_tokens": 10584,
+      "time_s": 23.43,
+      "cost_usd": 0.0033283
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/lab": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/lab",
+      "input_tokens": 7043,
+      "output_tokens": 1267,
+      "total_tokens": 8310,
+      "time_s": 9.71,
+      "cost_usd": 0.0020419
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/web": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/web",
+      "input_tokens": 7081,
+      "output_tokens": 1638,
+      "total_tokens": 8719,
+      "time_s": 11.51,
+      "cost_usd": 0.002235
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider/test": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider/test",
+      "input_tokens": 25534,
+      "output_tokens": 2216,
+      "total_tokens": 27750,
+      "time_s": 12.94,
+      "cost_usd": 0.006214600000000001
+    },
+    "dragon-rider-herald-hall/src/test/java/org/dragonrider/heraldhall": {
+      "folder": "dragon-rider-herald-hall/src/test/java/org/dragonrider/heraldhall",
+      "input_tokens": 7349,
+      "output_tokens": 1297,
+      "total_tokens": 8646,
+      "time_s": 8.74,
+      "cost_usd": 0.0021181
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/utils": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/utils",
+      "input_tokens": 13877,
+      "output_tokens": 3488,
+      "total_tokens": 17365,
+      "time_s": 18.66,
+      "cost_usd": 0.0045192
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/placeholder": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/placeholder",
+      "input_tokens": 3599,
+      "output_tokens": 1120,
+      "total_tokens": 4719,
+      "time_s": 7.95,
+      "cost_usd": 0.0012796
+    },
+    "dragon-rider-security-spring/src/main/java/org/dragonrider/security": {
+      "folder": "dragon-rider-security-spring/src/main/java/org/dragonrider/security",
+      "input_tokens": 2282,
+      "output_tokens": 695,
+      "total_tokens": 2977,
+      "time_s": 7.15,
+      "cost_usd": 0.0008037000000000001
+    },
+    "dragon-rider-rune-ward/src/main/java/org/dragonrider/runeward": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org/dragonrider/runeward",
+      "input_tokens": 7044,
+      "output_tokens": 2285,
+      "total_tokens": 9329,
+      "time_s": 13.06,
+      "cost_usd": 0.0025510999999999997
+    },
+    "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org/dragonrider/spring",
+      "input_tokens": 4615,
+      "output_tokens": 2145,
+      "total_tokens": 6760,
+      "time_s": 11.46,
+      "cost_usd": 0.0019953
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/strategy": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/strategy",
+      "input_tokens": 10218,
+      "output_tokens": 5505,
+      "total_tokens": 15723,
+      "time_s": 25.42,
+      "cost_usd": 0.0047959000000000005
+    },
+    "dragon-rider-security-spring/src/test/java/org/dragonrider/security": {
+      "folder": "dragon-rider-security-spring/src/test/java/org/dragonrider/security",
+      "input_tokens": 1872,
+      "output_tokens": 1695,
+      "total_tokens": 3567,
+      "time_s": 9.92,
+      "cost_usd": 0.0012217
+    },
+    "dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall": {
+      "folder": "dragon-rider-herald-hall/src/main/java/org/dragonrider/heraldhall",
+      "input_tokens": 11406,
+      "output_tokens": 5407,
+      "total_tokens": 16813,
+      "time_s": 23.9,
+      "cost_usd": 0.0049845
+    },
+    "dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/dragonhoard": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider/dragonhoard",
+      "input_tokens": 2365,
+      "output_tokens": 1079,
+      "total_tokens": 3444,
+      "time_s": 9.0,
+      "cost_usd": 0.0010123
+    },
+    "dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-council-seal/src/test/java/org/dragonrider/cache",
+      "input_tokens": 2296,
+      "output_tokens": 1218,
+      "total_tokens": 3514,
+      "time_s": 9.53,
+      "cost_usd": 0.001068
+    },
+    "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider/dragonhoard",
+      "input_tokens": 8255,
+      "output_tokens": 1571,
+      "total_tokens": 9826,
+      "time_s": 10.82,
+      "cost_usd": 0.0024363
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider/runeward",
+      "input_tokens": 6762,
+      "output_tokens": 4303,
+      "total_tokens": 11065,
+      "time_s": 19.41,
+      "cost_usd": 0.0035037000000000002
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/property": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/property",
+      "input_tokens": 23094,
+      "output_tokens": 10069,
+      "total_tokens": 33163,
+      "time_s": 48.51,
+      "cost_usd": 0.009653100000000001
+    },
+    "dragon-rider-store-council-seal/src/main/java/org/dragonrider/councilseal": {
+      "folder": "dragon-rider-store-council-seal/src/main/java/org/dragonrider/councilseal",
+      "input_tokens": 5692,
+      "output_tokens": 2979,
+      "total_tokens": 8671,
+      "time_s": 15.22,
+      "cost_usd": 0.0026276999999999997
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider/store": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider/store",
+      "input_tokens": 18211,
+      "output_tokens": 9580,
+      "total_tokens": 27791,
+      "time_s": 39.6,
+      "cost_usd": 0.008432
+    },
+    "dragon-rider-store-ember-forge/src/test/java/org/dragonrider/emberforge": {
+      "folder": "dragon-rider-store-ember-forge/src/test/java/org/dragonrider/emberforge",
+      "input_tokens": 2768,
+      "output_tokens": 1686,
+      "total_tokens": 4454,
+      "time_s": 10.79,
+      "cost_usd": 0.0013964
+    },
+    "dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge": {
+      "folder": "dragon-rider-store-ember-forge/src/main/java/org/dragonrider/emberforge",
+      "input_tokens": 4662,
+      "output_tokens": 3057,
+      "total_tokens": 7719,
+      "time_s": 15.82,
+      "cost_usd": 0.0024606999999999997
+    },
+    "dragon-rider-store-ember-ledger/src/main/java/org/dragonrider/emberledger": {
+      "folder": "dragon-rider-store-ember-ledger/src/main/java/org/dragonrider/emberledger",
+      "input_tokens": 3026,
+      "output_tokens": 1814,
+      "total_tokens": 4840,
+      "time_s": 10.77,
+      "cost_usd": 0.001512
+    },
+    "dragon-rider-store-goblin-vault/src/test/java/org/dragonrider/goblinvault": {
+      "folder": "dragon-rider-store-goblin-vault/src/test/java/org/dragonrider/goblinvault",
+      "input_tokens": 3359,
+      "output_tokens": 850,
+      "total_tokens": 4209,
+      "time_s": 8.11,
+      "cost_usd": 0.0010966
+    },
+    "dragon-rider-store-ember-ledger/src/test/java/org/dragonrider/emberledger": {
+      "folder": "dragon-rider-store-ember-ledger/src/test/java/org/dragonrider/emberledger",
+      "input_tokens": 5490,
+      "output_tokens": 1555,
+      "total_tokens": 7045,
+      "time_s": 10.35,
+      "cost_usd": 0.0018752999999999999
+    },
+    "dragon-rider-store-guild-charter/src/test/java/org/dragonrider/commonsconf": {
+      "folder": "dragon-rider-store-guild-charter/src/test/java/org/dragonrider/commonsconf",
+      "input_tokens": 5889,
+      "output_tokens": 1768,
+      "total_tokens": 7657,
+      "time_s": 11.58,
+      "cost_usd": 0.0020616000000000002
+    },
+    "dragon-rider-store-knot-weaver/src/test/java/org/dragonrider/knotweaver": {
+      "folder": "dragon-rider-store-knot-weaver/src/test/java/org/dragonrider/knotweaver",
+      "input_tokens": 10835,
+      "output_tokens": 1141,
+      "total_tokens": 11976,
+      "time_s": 8.87,
+      "cost_usd": 0.0027373000000000002
+    },
+    "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/cache",
+      "input_tokens": 3880,
+      "output_tokens": 1028,
+      "total_tokens": 4908,
+      "time_s": 9.2,
+      "cost_usd": 0.0012898
+    },
+    "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/phoenixnest": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/phoenixnest",
+      "input_tokens": 4811,
+      "output_tokens": 1227,
+      "total_tokens": 6038,
+      "time_s": 9.47,
+      "cost_usd": 0.0015755
+    },
+    "dragon-rider-store-guild-charter/src/main/java/org/dragonrider/commonsconf": {
+      "folder": "dragon-rider-store-guild-charter/src/main/java/org/dragonrider/commonsconf",
+      "input_tokens": 5158,
+      "output_tokens": 2659,
+      "total_tokens": 7817,
+      "time_s": 15.26,
+      "cost_usd": 0.0023609
+    },
+    "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/store": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider/store",
+      "input_tokens": 8718,
+      "output_tokens": 1136,
+      "total_tokens": 9854,
+      "time_s": 9.33,
+      "cost_usd": 0.0023114
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/store": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/store",
+      "input_tokens": 2005,
+      "output_tokens": 961,
+      "total_tokens": 2966,
+      "time_s": 8.7,
+      "cost_usd": 0.0008813
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider/cache",
+      "input_tokens": 3367,
+      "output_tokens": 1951,
+      "total_tokens": 5318,
+      "time_s": 12.51,
+      "cost_usd": 0.0016487
+    },
+    "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver": {
+      "folder": "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider/knotweaver",
+      "input_tokens": 8041,
+      "output_tokens": 3944,
+      "total_tokens": 11985,
+      "time_s": 18.64,
+      "cost_usd": 0.00358
+    },
+    "dragon-rider-store-raven-roost/src/main/java/org/dragonrider/ravenroost": {
+      "folder": "dragon-rider-store-raven-roost/src/main/java/org/dragonrider/ravenroost",
+      "input_tokens": 3484,
+      "output_tokens": 1019,
+      "total_tokens": 4503,
+      "time_s": 8.68,
+      "cost_usd": 0.0012060999999999999
+    },
+    "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault": {
+      "folder": "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider/goblinvault",
+      "input_tokens": 9258,
+      "output_tokens": 5044,
+      "total_tokens": 14302,
+      "time_s": 23.76,
+      "cost_usd": 0.0043734
+    },
+    "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/terracotta": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/terracotta",
+      "input_tokens": 2162,
+      "output_tokens": 547,
+      "total_tokens": 2709,
+      "time_s": 7.99,
+      "cost_usd": 0.0007057000000000001
+    },
+    "dragon-rider-store-raven-roost/src/main/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-raven-roost/src/main/java/org/dragonrider/cache",
+      "input_tokens": 3895,
+      "output_tokens": 2051,
+      "total_tokens": 5946,
+      "time_s": 12.35,
+      "cost_usd": 0.0018043
+    },
+    "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/cache",
+      "input_tokens": 4742,
+      "output_tokens": 1133,
+      "total_tokens": 5875,
+      "time_s": 9.85,
+      "cost_usd": 0.0015147
+    },
+    "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/store": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java/org/dragonrider/store",
+      "input_tokens": 3822,
+      "output_tokens": 1203,
+      "total_tokens": 5025,
+      "time_s": 10.11,
+      "cost_usd": 0.0013657
+    },
+    "dragon-rider-store-raven-roost/src/main/java/org/dragonrider/store": {
+      "folder": "dragon-rider-store-raven-roost/src/main/java/org/dragonrider/store",
+      "input_tokens": 7063,
+      "output_tokens": 1951,
+      "total_tokens": 9014,
+      "time_s": 13.7,
+      "cost_usd": 0.0023879
+    },
+    "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/propertystore": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/propertystore",
+      "input_tokens": 4217,
+      "output_tokens": 938,
+      "total_tokens": 5155,
+      "time_s": 8.77,
+      "cost_usd": 0.0013122
+    },
+    "dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/cache",
+      "input_tokens": 3848,
+      "output_tokens": 1844,
+      "total_tokens": 5692,
+      "time_s": 13.24,
+      "cost_usd": 0.0016914
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/test": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider/test",
+      "input_tokens": 2328,
+      "output_tokens": 983,
+      "total_tokens": 3311,
+      "time_s": 9.01,
+      "cost_usd": 0.0009569
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider/spring",
+      "input_tokens": 1570,
+      "output_tokens": 963,
+      "total_tokens": 2533,
+      "time_s": 8.29,
+      "cost_usd": 0.0007953000000000001
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider/mongo",
+      "input_tokens": 5224,
+      "output_tokens": 2560,
+      "total_tokens": 7784,
+      "time_s": 14.3,
+      "cost_usd": 0.0023246
+    },
+    "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/cache": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider/cache",
+      "input_tokens": 3971,
+      "output_tokens": 3045,
+      "total_tokens": 7016,
+      "time_s": 16.12,
+      "cost_usd": 0.0023165
+    },
+    "dragon-rider-store-storm-forge/src/main/java/org/dragonrider/stormforge": {
+      "folder": "dragon-rider-store-storm-forge/src/main/java/org/dragonrider/stormforge",
+      "input_tokens": 3344,
+      "output_tokens": 938,
+      "total_tokens": 4282,
+      "time_s": 8.09,
+      "cost_usd": 0.0011376
+    },
+    "dragon-rider-store-sorceress-chronicle/src/test/java/org/dragonrider/sorceresschronicle": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/test/java/org/dragonrider/sorceresschronicle",
+      "input_tokens": 6905,
+      "output_tokens": 2405,
+      "total_tokens": 9310,
+      "time_s": 13.65,
+      "cost_usd": 0.0025833
+    },
+    "dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/store": {
+      "folder": "dragon-rider-store-rune-coffer/src/main/java/org/dragonrider/store",
+      "input_tokens": 5763,
+      "output_tokens": 3829,
+      "total_tokens": 9592,
+      "time_s": 19.73,
+      "cost_usd": 0.0030669
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/awsssm": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider/awsssm",
+      "input_tokens": 2091,
+      "output_tokens": 783,
+      "total_tokens": 2874,
+      "time_s": 7.14,
+      "cost_usd": 0.0008095000000000001
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/awsssm": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider/awsssm",
+      "input_tokens": 2374,
+      "output_tokens": 1573,
+      "total_tokens": 3947,
+      "time_s": 10.11,
+      "cost_usd": 0.0012611
+    },
+    "dragon-rider-store-storm-forge/src/test/java/org/dragonrider/stormforge": {
+      "folder": "dragon-rider-store-storm-forge/src/test/java/org/dragonrider/stormforge",
+      "input_tokens": 2618,
+      "output_tokens": 1948,
+      "total_tokens": 4566,
+      "time_s": 11.44,
+      "cost_usd": 0.0014974
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider/phoenixvault",
+      "input_tokens": 2859,
+      "output_tokens": 940,
+      "total_tokens": 3799,
+      "time_s": 8.76,
+      "cost_usd": 0.0010416
+    },
+    "dragon-rider-store-titan-vault/src/test/java/org/dragonrider/titanvault": {
+      "folder": "dragon-rider-store-titan-vault/src/test/java/org/dragonrider/titanvault",
+      "input_tokens": 2077,
+      "output_tokens": 1049,
+      "total_tokens": 3126,
+      "time_s": 9.1,
+      "cost_usd": 0.0009397
+    },
+    "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test": {
+      "folder": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider/test",
+      "input_tokens": 2519,
+      "output_tokens": 646,
+      "total_tokens": 3165,
+      "time_s": 8.0,
+      "cost_usd": 0.0008266
+    },
+    "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider/willowledger",
+      "input_tokens": 2713,
+      "output_tokens": 1271,
+      "total_tokens": 3984,
+      "time_s": 10.28,
+      "cost_usd": 0.0011779
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/sorceresschronicle": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider/sorceresschronicle",
+      "input_tokens": 12879,
+      "output_tokens": 5455,
+      "total_tokens": 18334,
+      "time_s": 24.55,
+      "cost_usd": 0.0053031
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider/phoenixvault",
+      "input_tokens": 7210,
+      "output_tokens": 3785,
+      "total_tokens": 10995,
+      "time_s": 18.23,
+      "cost_usd": 0.0033343
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider/wyvernspring",
+      "input_tokens": 3441,
+      "output_tokens": 1903,
+      "total_tokens": 5344,
+      "time_s": 12.88,
+      "cost_usd": 0.0016395000000000001
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider/test": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider/test",
+      "input_tokens": 9908,
+      "output_tokens": 1301,
+      "total_tokens": 11209,
+      "time_s": 8.61,
+      "cost_usd": 0.0026319000000000004
+    },
+    "dragon-rider-strategy-oracle-brew/src/test/java/org/dragonrider/oraclebrew": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test/java/org/dragonrider/oraclebrew",
+      "input_tokens": 3561,
+      "output_tokens": 1678,
+      "total_tokens": 5239,
+      "time_s": 10.7,
+      "cost_usd": 0.001551
+    },
+    "dragon-rider-utils-json/src/test/java/org/dragonrider/utils": {
+      "folder": "dragon-rider-utils-json/src/test/java/org/dragonrider/utils",
+      "input_tokens": 1984,
+      "output_tokens": 624,
+      "total_tokens": 2608,
+      "time_s": 6.82,
+      "cost_usd": 0.0007086
+    },
+    "dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault": {
+      "folder": "dragon-rider-store-titan-vault/src/main/java/org/dragonrider/titanvault",
+      "input_tokens": 6665,
+      "output_tokens": 3924,
+      "total_tokens": 10589,
+      "time_s": 20.56,
+      "cost_usd": 0.0032948000000000005
+    },
+    "dragon-rider-strategy-oracle-brew/src/main/java/org/dragonrider/oraclebrew": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/main/java/org/dragonrider/oraclebrew",
+      "input_tokens": 7870,
+      "output_tokens": 2794,
+      "total_tokens": 10664,
+      "time_s": 16.52,
+      "cost_usd": 0.0029708
+    },
+    "dragon-rider-test/src/test/java/org/dragonrider/test": {
+      "folder": "dragon-rider-test/src/test/java/org/dragonrider/test",
+      "input_tokens": 3572,
+      "output_tokens": 1893,
+      "total_tokens": 5465,
+      "time_s": 11.19,
+      "cost_usd": 0.0016607
+    },
+    "dragon-rider-utils-json/src/main/java/org/dragonrider/utils": {
+      "folder": "dragon-rider-utils-json/src/main/java/org/dragonrider/utils",
+      "input_tokens": 3520,
+      "output_tokens": 1764,
+      "total_tokens": 5284,
+      "time_s": 11.03,
+      "cost_usd": 0.0015858
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider/web": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider/web",
+      "input_tokens": 14600,
+      "output_tokens": 1390,
+      "total_tokens": 15990,
+      "time_s": 9.81,
+      "cost_usd": 0.0036148
+    },
+    "dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/wyvernspring": {
+      "folder": "dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider/wyvernspring",
+      "input_tokens": 11914,
+      "output_tokens": 4533,
+      "total_tokens": 16447,
+      "time_s": 22.15,
+      "cost_usd": 0.0046491
+    },
+    "dragon-rider-web/src/main/resources/static/img/db": {
+      "folder": "dragon-rider-web/src/main/resources/static/img/db",
+      "input_tokens": 1702,
+      "output_tokens": 1085,
+      "total_tokens": 2787,
+      "time_s": 9.57,
+      "cost_usd": 0.0008827
+    },
+    "dragon-rider-web/src/main/resources/static/img/icons": {
+      "folder": "dragon-rider-web/src/main/resources/static/img/icons",
+      "input_tokens": 1075,
+      "output_tokens": 443,
+      "total_tokens": 1518,
+      "time_s": 7.79,
+      "cost_usd": 0.00043630000000000003
+    },
+    "dragon-rider-web/src/main/resources/static/img/flags": {
+      "folder": "dragon-rider-web/src/main/resources/static/img/flags",
+      "input_tokens": 1162,
+      "output_tokens": 824,
+      "total_tokens": 1986,
+      "time_s": 9.18,
+      "cost_usd": 0.0006441999999999999
+    },
+    "dragon-rider-web/src/main/resources/static/img/secu": {
+      "folder": "dragon-rider-web/src/main/resources/static/img/secu",
+      "input_tokens": 1095,
+      "output_tokens": 467,
+      "total_tokens": 1562,
+      "time_s": 8.02,
+      "cost_usd": 0.0004523
+    },
+    "dragon-rider-web/src/main/resources/static/img/strategy": {
+      "folder": "dragon-rider-web/src/main/resources/static/img/strategy",
+      "input_tokens": 1076,
+      "output_tokens": 432,
+      "total_tokens": 1508,
+      "time_s": 7.7,
+      "cost_usd": 0.000431
+    },
+    "dragon-rider-web/src/test/java/org/dragonrider/web": {
+      "folder": "dragon-rider-web/src/test/java/org/dragonrider/web",
+      "input_tokens": 1976,
+      "output_tokens": 753,
+      "total_tokens": 2729,
+      "time_s": 8.78,
+      "cost_usd": 0.0007715
+    },
+    "dragon-rider-webapi/src/main/java/org/dragonrider/web": {
+      "folder": "dragon-rider-webapi/src/main/java/org/dragonrider/web",
+      "input_tokens": 2047,
+      "output_tokens": 1015,
+      "total_tokens": 3062,
+      "time_s": 9.35,
+      "cost_usd": 0.0009167000000000001
+    },
+    "dragon-rider-web/src/main/resources/static/js/jquery": {
+      "folder": "dragon-rider-web/src/main/resources/static/js/jquery",
+      "input_tokens": 7989,
+      "output_tokens": 1961,
+      "total_tokens": 9950,
+      "time_s": 13.55,
+      "cost_usd": 0.0025781
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider/web",
+      "input_tokens": 2969,
+      "output_tokens": 2004,
+      "total_tokens": 4973,
+      "time_s": 12.62,
+      "cost_usd": 0.0015956
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider/web",
+      "input_tokens": 2585,
+      "output_tokens": 2030,
+      "total_tokens": 4615,
+      "time_s": 13.33,
+      "cost_usd": 0.0015317999999999998
+    },
+    "dragon-rider-web/src/main/resources/static/js/jqplot": {
+      "folder": "dragon-rider-web/src/main/resources/static/js/jqplot",
+      "input_tokens": 8747,
+      "output_tokens": 3607,
+      "total_tokens": 12354,
+      "time_s": 19.51,
+      "cost_usd": 0.0035526999999999998
+    },
+    "dragon-rider-herald-hall/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-herald-hall/src/test/java/org/dragonrider",
+      "input_tokens": 2362,
+      "output_tokens": 874,
+      "total_tokens": 3236,
+      "time_s": 11.79,
+      "cost_usd": 0.0009092
+    },
+    "dragon-rider-citadel-watch/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-citadel-watch/src/test/java/org/dragonrider",
+      "input_tokens": 2201,
+      "output_tokens": 1037,
+      "total_tokens": 3238,
+      "time_s": 11.79,
+      "cost_usd": 0.0009584999999999999
+    },
+    "dragon-rider-core/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-core/src/main/java/org/dragonrider",
+      "input_tokens": 20397,
+      "output_tokens": 922,
+      "total_tokens": 21319,
+      "time_s": 12.63,
+      "cost_usd": 0.0045402
+    },
+    "dragon-rider-security-spring/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-security-spring/src/main/java/org/dragonrider",
+      "input_tokens": 1755,
+      "output_tokens": 1328,
+      "total_tokens": 3083,
+      "time_s": 13.09,
+      "cost_usd": 0.0010148
+    },
+    "dragon-rider-citadel-watch/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-citadel-watch/src/main/java/org/dragonrider",
+      "input_tokens": 2511,
+      "output_tokens": 1350,
+      "total_tokens": 3861,
+      "time_s": 13.28,
+      "cost_usd": 0.001177
+    },
+    "dragon-rider-security-spring/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-security-spring/src/test/java/org/dragonrider",
+      "input_tokens": 1558,
+      "output_tokens": 957,
+      "total_tokens": 2515,
+      "time_s": 13.68,
+      "cost_usd": 0.0007899000000000001
+    },
+    "dragon-rider-core/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-core/src/test/java/org/dragonrider",
+      "input_tokens": 4551,
+      "output_tokens": 1344,
+      "total_tokens": 5895,
+      "time_s": 14.46,
+      "cost_usd": 0.001582
+    },
+    "dragon-rider-rune-ward/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org/dragonrider",
+      "input_tokens": 3652,
+      "output_tokens": 1751,
+      "total_tokens": 5403,
+      "time_s": 15.34,
+      "cost_usd": 0.0016057
+    },
+    "dragon-rider-herald-hall/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-herald-hall/src/main/java/org/dragonrider",
+      "input_tokens": 2654,
+      "output_tokens": 1378,
+      "total_tokens": 4032,
+      "time_s": 15.49,
+      "cost_usd": 0.0012196
+    },
+    "dragon-rider-rune-ward/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org/dragonrider",
+      "input_tokens": 3077,
+      "output_tokens": 1994,
+      "total_tokens": 5071,
+      "time_s": 15.68,
+      "cost_usd": 0.0016122
+    },
+    "dragon-rider-store-council-seal/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-council-seal/src/test/java/org/dragonrider",
+      "input_tokens": 1401,
+      "output_tokens": 727,
+      "total_tokens": 2128,
+      "time_s": 9.5,
+      "cost_usd": 0.0006435
+    },
+    "dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test/java/org/dragonrider",
+      "input_tokens": 1711,
+      "output_tokens": 852,
+      "total_tokens": 2563,
+      "time_s": 10.06,
+      "cost_usd": 0.000768
+    },
+    "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main/java/org/dragonrider",
+      "input_tokens": 2641,
+      "output_tokens": 1012,
+      "total_tokens": 3653,
+      "time_s": 10.89,
+      "cost_usd": 0.0010340000000000002
+    },
+    "dragon-rider-store-council-seal/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-council-seal/src/main/java/org/dragonrider",
+      "input_tokens": 2529,
+      "output_tokens": 1708,
+      "total_tokens": 4237,
+      "time_s": 12.42,
+      "cost_usd": 0.0013596
+    },
+    "dragon-rider-store-ember-ledger/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-ember-ledger/src/main/java/org/dragonrider",
+      "input_tokens": 2154,
+      "output_tokens": 679,
+      "total_tokens": 2833,
+      "time_s": 10.39,
+      "cost_usd": 0.0007701
+    },
+    "dragon-rider-store-ember-forge/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-ember-forge/src/main/java/org/dragonrider",
+      "input_tokens": 2100,
+      "output_tokens": 1253,
+      "total_tokens": 3353,
+      "time_s": 12.43,
+      "cost_usd": 0.0010463
+    },
+    "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-goblin-vault/src/main/java/org/dragonrider",
+      "input_tokens": 2645,
+      "output_tokens": 834,
+      "total_tokens": 3479,
+      "time_s": 11.37,
+      "cost_usd": 0.0009458000000000001
+    },
+    "dragon-rider-store-ember-forge/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-ember-forge/src/test/java/org/dragonrider",
+      "input_tokens": 2039,
+      "output_tokens": 1596,
+      "total_tokens": 3635,
+      "time_s": 13.37,
+      "cost_usd": 0.0012056
+    },
+    "dragon-rider-store-goblin-vault/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-goblin-vault/src/test/java/org/dragonrider",
+      "input_tokens": 1918,
+      "output_tokens": 997,
+      "total_tokens": 2915,
+      "time_s": 11.74,
+      "cost_usd": 0.0008819
+    },
+    "dragon-rider-store-ember-ledger/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-ember-ledger/src/test/java/org/dragonrider",
+      "input_tokens": 2622,
+      "output_tokens": 1259,
+      "total_tokens": 3881,
+      "time_s": 12.81,
+      "cost_usd": 0.0011537000000000001
+    },
+    "dragon-rider-store-guild-charter/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-guild-charter/src/main/java/org/dragonrider",
+      "input_tokens": 2553,
+      "output_tokens": 1097,
+      "total_tokens": 3650,
+      "time_s": 8.31,
+      "cost_usd": 0.0010589000000000002
+    },
+    "dragon-rider-store-knot-weaver/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-knot-weaver/src/test/java/org/dragonrider",
+      "input_tokens": 2209,
+      "output_tokens": 1055,
+      "total_tokens": 3264,
+      "time_s": 10.11,
+      "cost_usd": 0.0009691000000000001
+    },
+    "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-knot-weaver/src/main/java/org/dragonrider",
+      "input_tokens": 2498,
+      "output_tokens": 1245,
+      "total_tokens": 3743,
+      "time_s": 10.87,
+      "cost_usd": 0.0011219
+    },
+    "dragon-rider-store-guild-charter/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-guild-charter/src/test/java/org/dragonrider",
+      "input_tokens": 2292,
+      "output_tokens": 2112,
+      "total_tokens": 4404,
+      "time_s": 11.93,
+      "cost_usd": 0.0015142
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java/org/dragonrider",
+      "input_tokens": 2692,
+      "output_tokens": 1345,
+      "total_tokens": 4037,
+      "time_s": 13.4,
+      "cost_usd": 0.0012107
+    },
+    "dragon-rider-store-raven-roost/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java/org/dragonrider",
+      "input_tokens": 3665,
+      "output_tokens": 1109,
+      "total_tokens": 4774,
+      "time_s": 12.18,
+      "cost_usd": 0.0012873
+    },
+    "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main/java/org/dragonrider",
+      "input_tokens": 4482,
+      "output_tokens": 1908,
+      "total_tokens": 6390,
+      "time_s": 14.74,
+      "cost_usd": 0.0018502
+    },
+    "dragon-rider-store-rune-coffer/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-rune-coffer/src/main/java/org/dragonrider",
+      "input_tokens": 3576,
+      "output_tokens": 1397,
+      "total_tokens": 4973,
+      "time_s": 12.6,
+      "cost_usd": 0.0014135
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main/java/org/dragonrider",
+      "input_tokens": 1991,
+      "output_tokens": 1032,
+      "total_tokens": 3023,
+      "time_s": 11.36,
+      "cost_usd": 0.000914
+    },
+    "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/java/org/dragonrider",
+      "input_tokens": 3109,
+      "output_tokens": 1284,
+      "total_tokens": 4393,
+      "time_s": 13.24,
+      "cost_usd": 0.0012636000000000001
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test/java/org/dragonrider",
+      "input_tokens": 1549,
+      "output_tokens": 1152,
+      "total_tokens": 2701,
+      "time_s": 9.22,
+      "cost_usd": 0.0008856000000000001
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main/java/org/dragonrider",
+      "input_tokens": 2772,
+      "output_tokens": 1138,
+      "total_tokens": 3910,
+      "time_s": 9.92,
+      "cost_usd": 0.0011232
+    },
+    "dragon-rider-store-sorceress-chronicle/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/test/java/org/dragonrider",
+      "input_tokens": 2371,
+      "output_tokens": 1345,
+      "total_tokens": 3716,
+      "time_s": 9.58,
+      "cost_usd": 0.0011465
+    },
+    "dragon-rider-store-raven-roost/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-raven-roost/src/main/java/org/dragonrider",
+      "input_tokens": 4527,
+      "output_tokens": 3171,
+      "total_tokens": 7698,
+      "time_s": 19.9,
+      "cost_usd": 0.0024907
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java/org/dragonrider",
+      "input_tokens": 1676,
+      "output_tokens": 1106,
+      "total_tokens": 2782,
+      "time_s": 9.35,
+      "cost_usd": 0.000888
+    },
+    "dragon-rider-store-storm-forge/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-storm-forge/src/main/java/org/dragonrider",
+      "input_tokens": 2004,
+      "output_tokens": 1746,
+      "total_tokens": 3750,
+      "time_s": 11.55,
+      "cost_usd": 0.0012736
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org/dragonrider",
+      "input_tokens": 1858,
+      "output_tokens": 1335,
+      "total_tokens": 3193,
+      "time_s": 11.04,
+      "cost_usd": 0.0010389000000000002
+    },
+    "dragon-rider-store-storm-forge/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-storm-forge/src/test/java/org/dragonrider",
+      "input_tokens": 1771,
+      "output_tokens": 1547,
+      "total_tokens": 3318,
+      "time_s": 11.61,
+      "cost_usd": 0.0011275
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org/dragonrider",
+      "input_tokens": 1621,
+      "output_tokens": 1073,
+      "total_tokens": 2694,
+      "time_s": 10.4,
+      "cost_usd": 0.0008604999999999999
+    },
+    "dragon-rider-store-titan-vault/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-titan-vault/src/test/java/org/dragonrider",
+      "input_tokens": 1692,
+      "output_tokens": 776,
+      "total_tokens": 2468,
+      "time_s": 8.3,
+      "cost_usd": 0.0007262
+    },
+    "dragon-rider-store-titan-vault/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-titan-vault/src/main/java/org/dragonrider",
+      "input_tokens": 2381,
+      "output_tokens": 1041,
+      "total_tokens": 3422,
+      "time_s": 9.2,
+      "cost_usd": 0.0009965
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org/dragonrider",
+      "input_tokens": 2565,
+      "output_tokens": 1600,
+      "total_tokens": 4165,
+      "time_s": 12.25,
+      "cost_usd": 0.0013128000000000003
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org/dragonrider",
+      "input_tokens": 1597,
+      "output_tokens": 1339,
+      "total_tokens": 2936,
+      "time_s": 10.56,
+      "cost_usd": 0.0009887
+    },
+    "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java/org/dragonrider",
+      "input_tokens": 1656,
+      "output_tokens": 1601,
+      "total_tokens": 3257,
+      "time_s": 10.26,
+      "cost_usd": 0.0011315000000000001
+    },
+    "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-willow-ledger/src/test/java/org/dragonrider",
+      "input_tokens": 1346,
+      "output_tokens": 1129,
+      "total_tokens": 2475,
+      "time_s": 8.64,
+      "cost_usd": 0.0008335
+    },
+    "dragon-rider-strategy-oracle-brew/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/main/java/org/dragonrider",
+      "input_tokens": 2576,
+      "output_tokens": 753,
+      "total_tokens": 3329,
+      "time_s": 9.06,
+      "cost_usd": 0.0008915
+    },
+    "dragon-rider-strategy-oracle-brew/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test/java/org/dragonrider",
+      "input_tokens": 2233,
+      "output_tokens": 748,
+      "total_tokens": 2981,
+      "time_s": 9.09,
+      "cost_usd": 0.0008204
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java/org/dragonrider",
+      "input_tokens": 1735,
+      "output_tokens": 1156,
+      "total_tokens": 2891,
+      "time_s": 9.61,
+      "cost_usd": 0.0009247999999999999
+    },
+    "dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-store-wyvern-spring/src/main/java/org/dragonrider",
+      "input_tokens": 2646,
+      "output_tokens": 1423,
+      "total_tokens": 4069,
+      "time_s": 11.19,
+      "cost_usd": 0.0012405
+    },
+    "dragon-rider-test/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-test/src/test/java/org/dragonrider",
+      "input_tokens": 1583,
+      "output_tokens": 968,
+      "total_tokens": 2551,
+      "time_s": 10.25,
+      "cost_usd": 0.0008003999999999999
+    },
+    "dragon-rider-utils-json/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-utils-json/src/test/java/org/dragonrider",
+      "input_tokens": 1309,
+      "output_tokens": 994,
+      "total_tokens": 2303,
+      "time_s": 10.12,
+      "cost_usd": 0.0007586000000000001
+    },
+    "dragon-rider-utils-json/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-utils-json/src/main/java/org/dragonrider",
+      "input_tokens": 1665,
+      "output_tokens": 1333,
+      "total_tokens": 2998,
+      "time_s": 10.8,
+      "cost_usd": 0.0009993
+    },
+    "dragon-rider-web/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-web/src/main/java/org/dragonrider",
+      "input_tokens": 2447,
+      "output_tokens": 1003,
+      "total_tokens": 3450,
+      "time_s": 9.49,
+      "cost_usd": 0.0009907000000000002
+    },
+    "dragon-rider-test/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-test/src/main/java/org/dragonrider",
+      "input_tokens": 2358,
+      "output_tokens": 1984,
+      "total_tokens": 4342,
+      "time_s": 14.28,
+      "cost_usd": 0.0014634
+    },
+    "dragon-rider-web/src/main/resources/META-INF/tags": {
+      "folder": "dragon-rider-web/src/main/resources/META-INF/tags",
+      "input_tokens": 1074,
+      "output_tokens": 970,
+      "total_tokens": 2044,
+      "time_s": 10.35,
+      "cost_usd": 0.0006996000000000001
+    },
+    "dragon-rider-web/src/main/resources/static/img": {
+      "folder": "dragon-rider-web/src/main/resources/static/img",
+      "input_tokens": 3163,
+      "output_tokens": 608,
+      "total_tokens": 3771,
+      "time_s": 7.22,
+      "cost_usd": 0.0009364000000000001
+    },
+    "dragon-rider-web/src/main/resources/static/font": {
+      "folder": "dragon-rider-web/src/main/resources/static/font",
+      "input_tokens": 1242,
+      "output_tokens": 1061,
+      "total_tokens": 2303,
+      "time_s": 9.75,
+      "cost_usd": 0.0007787
+    },
+    "dragon-rider-web/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-web/src/test/java/org/dragonrider",
+      "input_tokens": 1476,
+      "output_tokens": 844,
+      "total_tokens": 2320,
+      "time_s": 8.89,
+      "cost_usd": 0.000717
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org/dragonrider",
+      "input_tokens": 1958,
+      "output_tokens": 962,
+      "total_tokens": 2920,
+      "time_s": 8.75,
+      "cost_usd": 0.0008724
+    },
+    "dragon-rider-webapi/src/main/java/org/dragonrider": {
+      "folder": "dragon-rider-webapi/src/main/java/org/dragonrider",
+      "input_tokens": 1648,
+      "output_tokens": 1115,
+      "total_tokens": 2763,
+      "time_s": 9.25,
+      "cost_usd": 0.0008869
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org/dragonrider",
+      "input_tokens": 1667,
+      "output_tokens": 996,
+      "total_tokens": 2663,
+      "time_s": 8.43,
+      "cost_usd": 0.0008312
+    },
+    "dragon-rider-web/src/main/resources/static/css": {
+      "folder": "dragon-rider-web/src/main/resources/static/css",
+      "input_tokens": 21204,
+      "output_tokens": 4285,
+      "total_tokens": 25489,
+      "time_s": 22.03,
+      "cost_usd": 0.0063831
+    },
+    "dragon-rider-web/src/main/resources/static/js": {
+      "folder": "dragon-rider-web/src/main/resources/static/js",
+      "input_tokens": 15892,
+      "output_tokens": 7299,
+      "total_tokens": 23191,
+      "time_s": 33.21,
+      "cost_usd": 0.006827700000000001
+    },
+    "dragon-rider-core/src/test/java/org": {
+      "folder": "dragon-rider-core/src/test/java/org",
+      "input_tokens": 1443,
+      "output_tokens": 637,
+      "total_tokens": 2080,
+      "time_s": 9.93,
+      "cost_usd": 0.0006069000000000001
+    },
+    "dragon-rider-rune-ward/src/test/java/org": {
+      "folder": "dragon-rider-rune-ward/src/test/java/org",
+      "input_tokens": 1578,
+      "output_tokens": 928,
+      "total_tokens": 2506,
+      "time_s": 11.05,
+      "cost_usd": 0.0007794
+    },
+    "dragon-rider-citadel-watch/src/test/java/org": {
+      "folder": "dragon-rider-citadel-watch/src/test/java/org",
+      "input_tokens": 1483,
+      "output_tokens": 892,
+      "total_tokens": 2375,
+      "time_s": 11.17,
+      "cost_usd": 0.0007424
+    },
+    "dragon-rider-rune-ward/src/main/java/org": {
+      "folder": "dragon-rider-rune-ward/src/main/java/org",
+      "input_tokens": 1759,
+      "output_tokens": 988,
+      "total_tokens": 2747,
+      "time_s": 11.57,
+      "cost_usd": 0.0008456
+    },
+    "dragon-rider-citadel-watch/src/main/java/org": {
+      "folder": "dragon-rider-citadel-watch/src/main/java/org",
+      "input_tokens": 1437,
+      "output_tokens": 852,
+      "total_tokens": 2289,
+      "time_s": 11.75,
+      "cost_usd": 0.0007132
+    },
+    "dragon-rider-rune-ward/src/test/java/META-INF": {
+      "folder": "dragon-rider-rune-ward/src/test/java/META-INF",
+      "input_tokens": 1075,
+      "output_tokens": 566,
+      "total_tokens": 1641,
+      "time_s": 11.78,
+      "cost_usd": 0.0004978000000000001
+    },
+    "dragon-rider-core/src/main/java/org": {
+      "folder": "dragon-rider-core/src/main/java/org",
+      "input_tokens": 1973,
+      "output_tokens": 711,
+      "total_tokens": 2684,
+      "time_s": 11.93,
+      "cost_usd": 0.0007499000000000001
+    },
+    "dragon-rider-herald-hall/src/main/java/org": {
+      "folder": "dragon-rider-herald-hall/src/main/java/org",
+      "input_tokens": 1438,
+      "output_tokens": 871,
+      "total_tokens": 2309,
+      "time_s": 12.45,
+      "cost_usd": 0.0007229000000000001
+    },
+    "dragon-rider-rune-ward/src/main/resources/META-INF": {
+      "folder": "dragon-rider-rune-ward/src/main/resources/META-INF",
+      "input_tokens": 1094,
+      "output_tokens": 1061,
+      "total_tokens": 2155,
+      "time_s": 14.51,
+      "cost_usd": 0.0007491
+    },
+    "dragon-rider-herald-hall/src/test/java/org": {
+      "folder": "dragon-rider-herald-hall/src/test/java/org",
+      "input_tokens": 1471,
+      "output_tokens": 1390,
+      "total_tokens": 2861,
+      "time_s": 14.7,
+      "cost_usd": 0.000989
+    },
+    "dragon-rider-store-council-seal/src/test/java/org": {
+      "folder": "dragon-rider-store-council-seal/src/test/java/org",
+      "input_tokens": 1413,
+      "output_tokens": 616,
+      "total_tokens": 2029,
+      "time_s": 9.98,
+      "cost_usd": 0.0005904
+    },
+    "dragon-rider-security-spring/src/test/java/org": {
+      "folder": "dragon-rider-security-spring/src/test/java/org",
+      "input_tokens": 1362,
+      "output_tokens": 788,
+      "total_tokens": 2150,
+      "time_s": 11.02,
+      "cost_usd": 0.0006662
+    },
+    "dragon-rider-security-spring/src/main/java/org": {
+      "folder": "dragon-rider-security-spring/src/main/java/org",
+      "input_tokens": 1581,
+      "output_tokens": 1662,
+      "total_tokens": 3243,
+      "time_s": 12.41,
+      "cost_usd": 0.001147
+    },
+    "dragon-rider-store-dragon-hoard/src/test/java/org": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test/java/org",
+      "input_tokens": 1503,
+      "output_tokens": 882,
+      "total_tokens": 2385,
+      "time_s": 10.7,
+      "cost_usd": 0.0007414
+    },
+    "dragon-rider-store-dragon-hoard/src/main/java/org": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main/java/org",
+      "input_tokens": 1392,
+      "output_tokens": 934,
+      "total_tokens": 2326,
+      "time_s": 11.73,
+      "cost_usd": 0.0007452
+    },
+    "dragon-rider-store-ember-forge/src/main/java/org": {
+      "folder": "dragon-rider-store-ember-forge/src/main/java/org",
+      "input_tokens": 1495,
+      "output_tokens": 859,
+      "total_tokens": 2354,
+      "time_s": 12.7,
+      "cost_usd": 0.0007283
+    },
+    "dragon-rider-store-council-seal/src/main/java/org": {
+      "folder": "dragon-rider-store-council-seal/src/main/java/org",
+      "input_tokens": 1566,
+      "output_tokens": 1359,
+      "total_tokens": 2925,
+      "time_s": 13.92,
+      "cost_usd": 0.0009925
+    },
+    "dragon-rider-store-ember-forge/src/test/java/org": {
+      "folder": "dragon-rider-store-ember-forge/src/test/java/org",
+      "input_tokens": 1533,
+      "output_tokens": 1305,
+      "total_tokens": 2838,
+      "time_s": 14.5,
+      "cost_usd": 0.0009588999999999999
+    },
+    "dragon-rider-store-ember-ledger/src/test/java/org": {
+      "folder": "dragon-rider-store-ember-ledger/src/test/java/org",
+      "input_tokens": 1558,
+      "output_tokens": 1191,
+      "total_tokens": 2749,
+      "time_s": 13.24,
+      "cost_usd": 0.0009069
+    },
+    "dragon-rider-store-goblin-vault/src/main/java/org": {
+      "folder": "dragon-rider-store-goblin-vault/src/main/java/org",
+      "input_tokens": 1311,
+      "output_tokens": 641,
+      "total_tokens": 1952,
+      "time_s": 9.37,
+      "cost_usd": 0.0005825
+    },
+    "dragon-rider-store-ember-ledger/src/main/java/org": {
+      "folder": "dragon-rider-store-ember-ledger/src/main/java/org",
+      "input_tokens": 1298,
+      "output_tokens": 841,
+      "total_tokens": 2139,
+      "time_s": 17.28,
+      "cost_usd": 0.0006799
+    },
+    "dragon-rider-store-goblin-vault/src/test/java/org": {
+      "folder": "dragon-rider-store-goblin-vault/src/test/java/org",
+      "input_tokens": 1523,
+      "output_tokens": 634,
+      "total_tokens": 2157,
+      "time_s": 9.73,
+      "cost_usd": 0.0006214
+    },
+    "dragon-rider-store-guild-charter/src/test/java/org": {
+      "folder": "dragon-rider-store-guild-charter/src/test/java/org",
+      "input_tokens": 1905,
+      "output_tokens": 1025,
+      "total_tokens": 2930,
+      "time_s": 11.9,
+      "cost_usd": 0.0008933000000000001
+    },
+    "dragon-rider-store-guild-charter/src/main/java/org": {
+      "folder": "dragon-rider-store-guild-charter/src/main/java/org",
+      "input_tokens": 1767,
+      "output_tokens": 1193,
+      "total_tokens": 2960,
+      "time_s": 13.17,
+      "cost_usd": 0.0009497
+    },
+    "dragon-rider-store-knot-weaver/src/main/java/org": {
+      "folder": "dragon-rider-store-knot-weaver/src/main/java/org",
+      "input_tokens": 1420,
+      "output_tokens": 1223,
+      "total_tokens": 2643,
+      "time_s": 14.07,
+      "cost_usd": 0.0008952999999999999
+    },
+    "dragon-rider-store-knot-weaver/src/test/java/org": {
+      "folder": "dragon-rider-store-knot-weaver/src/test/java/org",
+      "input_tokens": 1273,
+      "output_tokens": 803,
+      "total_tokens": 2076,
+      "time_s": 13.21,
+      "cost_usd": 0.0006559000000000001
+    },
+    "dragon-rider-store-phoenix-nest/src/main/java/org": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main/java/org",
+      "input_tokens": 1931,
+      "output_tokens": 1626,
+      "total_tokens": 3557,
+      "time_s": 14.5,
+      "cost_usd": 0.001199
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java/org": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java/org",
+      "input_tokens": 1679,
+      "output_tokens": 1146,
+      "total_tokens": 2825,
+      "time_s": 13.51,
+      "cost_usd": 0.0009086000000000001
+    },
+    "dragon-rider-store-rune-coffer/src/test/java/org": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/java/org",
+      "input_tokens": 1594,
+      "output_tokens": 891,
+      "total_tokens": 2485,
+      "time_s": 10.35,
+      "cost_usd": 0.0007641
+    },
+    "dragon-rider-store-raven-roost/src/test/java/org": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java/org",
+      "input_tokens": 1483,
+      "output_tokens": 991,
+      "total_tokens": 2474,
+      "time_s": 11.66,
+      "cost_usd": 0.0007918999999999999
+    },
+    "dragon-rider-store-raven-roost/src/main/java/org": {
+      "folder": "dragon-rider-store-raven-roost/src/main/java/org",
+      "input_tokens": 2276,
+      "output_tokens": 1859,
+      "total_tokens": 4135,
+      "time_s": 14.96,
+      "cost_usd": 0.0013844999999999999
+    },
+    "dragon-rider-store-rune-coffer/src/main/java/org": {
+      "folder": "dragon-rider-store-rune-coffer/src/main/java/org",
+      "input_tokens": 1730,
+      "output_tokens": 995,
+      "total_tokens": 2725,
+      "time_s": 11.49,
+      "cost_usd": 0.0008433
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main/java/org": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main/java/org",
+      "input_tokens": 1273,
+      "output_tokens": 441,
+      "total_tokens": 1714,
+      "time_s": 6.97,
+      "cost_usd": 0.0004749
+    },
+    "dragon-rider-store-sorceress-chronicle/src/test/java/org": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/test/java/org",
+      "input_tokens": 1511,
+      "output_tokens": 904,
+      "total_tokens": 2415,
+      "time_s": 9.08,
+      "cost_usd": 0.000754
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main/java/org": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main/java/org",
+      "input_tokens": 1445,
+      "output_tokens": 1347,
+      "total_tokens": 2792,
+      "time_s": 12.6,
+      "cost_usd": 0.0009623000000000001
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test/java/org": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test/java/org",
+      "input_tokens": 1499,
+      "output_tokens": 1736,
+      "total_tokens": 3235,
+      "time_s": 12.58,
+      "cost_usd": 0.0011676
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java/org": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java/org",
+      "input_tokens": 1398,
+      "output_tokens": 909,
+      "total_tokens": 2307,
+      "time_s": 8.96,
+      "cost_usd": 0.0007339
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/resources/META-INF": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/resources/META-INF",
+      "input_tokens": 1077,
+      "output_tokens": 574,
+      "total_tokens": 1651,
+      "time_s": 8.09,
+      "cost_usd": 0.0005022
+    },
+    "dragon-rider-store-storm-forge/src/test/java/org": {
+      "folder": "dragon-rider-store-storm-forge/src/test/java/org",
+      "input_tokens": 1417,
+      "output_tokens": 642,
+      "total_tokens": 2059,
+      "time_s": 8.9,
+      "cost_usd": 0.0006042
+    },
+    "dragon-rider-store-storm-forge/src/main/java/org": {
+      "folder": "dragon-rider-store-storm-forge/src/main/java/org",
+      "input_tokens": 1669,
+      "output_tokens": 1175,
+      "total_tokens": 2844,
+      "time_s": 10.28,
+      "cost_usd": 0.0009211
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test/java/org",
+      "input_tokens": 1466,
+      "output_tokens": 743,
+      "total_tokens": 2209,
+      "time_s": 9.89,
+      "cost_usd": 0.0006644999999999999
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/main/java/org",
+      "input_tokens": 1543,
+      "output_tokens": 1414,
+      "total_tokens": 2957,
+      "time_s": 11.47,
+      "cost_usd": 0.0010154
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/java/org",
+      "input_tokens": 1495,
+      "output_tokens": 774,
+      "total_tokens": 2269,
+      "time_s": 10.19,
+      "cost_usd": 0.0006858
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/site/resources/images": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/site/resources/images",
+      "input_tokens": 1079,
+      "output_tokens": 379,
+      "total_tokens": 1458,
+      "time_s": 8.9,
+      "cost_usd": 0.00040510000000000003
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/java/org",
+      "input_tokens": 1470,
+      "output_tokens": 581,
+      "total_tokens": 2051,
+      "time_s": 8.96,
+      "cost_usd": 0.0005843
+    },
+    "dragon-rider-store-titan-vault/src/test/java/org": {
+      "folder": "dragon-rider-store-titan-vault/src/test/java/org",
+      "input_tokens": 1389,
+      "output_tokens": 588,
+      "total_tokens": 1977,
+      "time_s": 9.14,
+      "cost_usd": 0.0005716
+    },
+    "dragon-rider-store-willow-ledger/src/main/java/org": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java/org",
+      "input_tokens": 1689,
+      "output_tokens": 1074,
+      "total_tokens": 2763,
+      "time_s": 10.12,
+      "cost_usd": 0.0008746000000000001
+    },
+    "dragon-rider-store-titan-vault/src/main/java/org": {
+      "folder": "dragon-rider-store-titan-vault/src/main/java/org",
+      "input_tokens": 1499,
+      "output_tokens": 1261,
+      "total_tokens": 2760,
+      "time_s": 10.92,
+      "cost_usd": 0.0009301
+    },
+    "dragon-rider-store-willow-ledger/src/test/java/org": {
+      "folder": "dragon-rider-store-willow-ledger/src/test/java/org",
+      "input_tokens": 1390,
+      "output_tokens": 767,
+      "total_tokens": 2157,
+      "time_s": 10.54,
+      "cost_usd": 0.0006613
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java/org": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java/org",
+      "input_tokens": 1727,
+      "output_tokens": 626,
+      "total_tokens": 2353,
+      "time_s": 9.07,
+      "cost_usd": 0.0006582000000000001
+    },
+    "dragon-rider-store-wyvern-spring/src/main/java/org": {
+      "folder": "dragon-rider-store-wyvern-spring/src/main/java/org",
+      "input_tokens": 1541,
+      "output_tokens": 1046,
+      "total_tokens": 2587,
+      "time_s": 10.93,
+      "cost_usd": 0.000831
+    },
+    "dragon-rider-strategy-oracle-brew/src/main/java/org": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/main/java/org",
+      "input_tokens": 1399,
+      "output_tokens": 1000,
+      "total_tokens": 2399,
+      "time_s": 10.79,
+      "cost_usd": 0.0007796000000000001
+    },
+    "dragon-rider-strategy-oracle-brew/src/test/java/org": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test/java/org",
+      "input_tokens": 1541,
+      "output_tokens": 1367,
+      "total_tokens": 2908,
+      "time_s": 11.4,
+      "cost_usd": 0.0009915
+    },
+    "dragon-rider-strategy-oracle-brew/src/test/resources/META-INF": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test/resources/META-INF",
+      "input_tokens": 1499,
+      "output_tokens": 935,
+      "total_tokens": 2434,
+      "time_s": 10.79,
+      "cost_usd": 0.0007670999999999999
+    },
+    "dragon-rider-test/src/main/java/org": {
+      "folder": "dragon-rider-test/src/main/java/org",
+      "input_tokens": 1579,
+      "output_tokens": 1078,
+      "total_tokens": 2657,
+      "time_s": 10.99,
+      "cost_usd": 0.0008546000000000001
+    },
+    "dragon-rider-utils-json/src/test/java/org": {
+      "folder": "dragon-rider-utils-json/src/test/java/org",
+      "input_tokens": 1441,
+      "output_tokens": 545,
+      "total_tokens": 1986,
+      "time_s": 8.65,
+      "cost_usd": 0.0005605
+    },
+    "dragon-rider-test/src/test/java/org": {
+      "folder": "dragon-rider-test/src/test/java/org",
+      "input_tokens": 1509,
+      "output_tokens": 1068,
+      "total_tokens": 2577,
+      "time_s": 11.31,
+      "cost_usd": 0.0008356
+    },
+    "dragon-rider-utils-json/src/main/java/org": {
+      "folder": "dragon-rider-utils-json/src/main/java/org",
+      "input_tokens": 1583,
+      "output_tokens": 1467,
+      "total_tokens": 3050,
+      "time_s": 12.24,
+      "cost_usd": 0.0010498999999999999
+    },
+    "dragon-rider-web/src/main/java/org": {
+      "folder": "dragon-rider-web/src/main/java/org",
+      "input_tokens": 1474,
+      "output_tokens": 949,
+      "total_tokens": 2423,
+      "time_s": 9.39,
+      "cost_usd": 0.0007691
+    },
+    "dragon-rider-web/src/main/resources/META-INF": {
+      "folder": "dragon-rider-web/src/main/resources/META-INF",
+      "input_tokens": 1479,
+      "output_tokens": 1253,
+      "total_tokens": 2732,
+      "time_s": 10.88,
+      "cost_usd": 0.0009221
+    },
+    "dragon-rider-web/src/test/java/org": {
+      "folder": "dragon-rider-web/src/test/java/org",
+      "input_tokens": 1423,
+      "output_tokens": 805,
+      "total_tokens": 2228,
+      "time_s": 8.67,
+      "cost_usd": 0.0006869
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java/org": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java/org",
+      "input_tokens": 1680,
+      "output_tokens": 1125,
+      "total_tokens": 2805,
+      "time_s": 9.27,
+      "cost_usd": 0.0008983
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java/org": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java/org",
+      "input_tokens": 1442,
+      "output_tokens": 922,
+      "total_tokens": 2364,
+      "time_s": 9.23,
+      "cost_usd": 0.0007492
+    },
+    "dragon-rider-webapi/src/main/java/org": {
+      "folder": "dragon-rider-webapi/src/main/java/org",
+      "input_tokens": 1390,
+      "output_tokens": 1400,
+      "total_tokens": 2790,
+      "time_s": 10.79,
+      "cost_usd": 0.0009778
+    },
+    "dragon-rider-web/src/main/resources/static": {
+      "folder": "dragon-rider-web/src/main/resources/static",
+      "input_tokens": 5848,
+      "output_tokens": 2588,
+      "total_tokens": 8436,
+      "time_s": 15.52,
+      "cost_usd": 0.0024634
+    },
+    "dragon-rider-web/src/main/resources/views": {
+      "folder": "dragon-rider-web/src/main/resources/views",
+      "input_tokens": 26364,
+      "output_tokens": 2130,
+      "total_tokens": 28494,
+      "time_s": 13.86,
+      "cost_usd": 0.0063376
+    },
+    "dragon-rider-herald-hall/src/main/java": {
+      "folder": "dragon-rider-herald-hall/src/main/java",
+      "input_tokens": 1447,
+      "output_tokens": 736,
+      "total_tokens": 2183,
+      "time_s": 10.87,
+      "cost_usd": 0.0006572
+    },
+    "dragon-rider-core/src/test/java": {
+      "folder": "dragon-rider-core/src/test/java",
+      "input_tokens": 1363,
+      "output_tokens": 646,
+      "total_tokens": 2009,
+      "time_s": 11.13,
+      "cost_usd": 0.0005954
+    },
+    "dragon-rider-core/src/main/java": {
+      "folder": "dragon-rider-core/src/main/java",
+      "input_tokens": 1389,
+      "output_tokens": 752,
+      "total_tokens": 2141,
+      "time_s": 12.56,
+      "cost_usd": 0.0006536000000000001
+    },
+    "dragon-rider-citadel-watch/src/test/resources": {
+      "folder": "dragon-rider-citadel-watch/src/test/resources",
+      "input_tokens": 2527,
+      "output_tokens": 866,
+      "total_tokens": 3393,
+      "time_s": 12.74,
+      "cost_usd": 0.0009382
+    },
+    "dragon-rider-citadel-watch/src/test/java": {
+      "folder": "dragon-rider-citadel-watch/src/test/java",
+      "input_tokens": 1517,
+      "output_tokens": 1402,
+      "total_tokens": 2919,
+      "time_s": 13.12,
+      "cost_usd": 0.0010042
+    },
+    "dragon-rider-herald-hall/src/test/java": {
+      "folder": "dragon-rider-herald-hall/src/test/java",
+      "input_tokens": 1514,
+      "output_tokens": 1355,
+      "total_tokens": 2869,
+      "time_s": 14.21,
+      "cost_usd": 0.0009801
+    },
+    "dragon-rider-citadel-watch/src/main/java": {
+      "folder": "dragon-rider-citadel-watch/src/main/java",
+      "input_tokens": 1480,
+      "output_tokens": 1420,
+      "total_tokens": 2900,
+      "time_s": 14.52,
+      "cost_usd": 0.0010058
+    },
+    "dragon-rider-core/src/main/resources": {
+      "folder": "dragon-rider-core/src/main/resources",
+      "input_tokens": 11710,
+      "output_tokens": 1328,
+      "total_tokens": 13038,
+      "time_s": 14.83,
+      "cost_usd": 0.0030058000000000003
+    },
+    "dragon-rider-herald-hall/src/test/resources": {
+      "folder": "dragon-rider-herald-hall/src/test/resources",
+      "input_tokens": 3500,
+      "output_tokens": 2186,
+      "total_tokens": 5686,
+      "time_s": 18.73,
+      "cost_usd": 0.0017927999999999998
+    },
+    "dragon-rider-rune-ward/src/main/java": {
+      "folder": "dragon-rider-rune-ward/src/main/java",
+      "input_tokens": 1621,
+      "output_tokens": 1052,
+      "total_tokens": 2673,
+      "time_s": 8.9,
+      "cost_usd": 0.0008500000000000001
+    },
+    "dragon-rider-rune-ward/src/main/resources": {
+      "folder": "dragon-rider-rune-ward/src/main/resources",
+      "input_tokens": 2295,
+      "output_tokens": 1241,
+      "total_tokens": 3536,
+      "time_s": 10.04,
+      "cost_usd": 0.0010793
+    },
+    "dragon-rider-rune-ward/src/test/java": {
+      "folder": "dragon-rider-rune-ward/src/test/java",
+      "input_tokens": 1918,
+      "output_tokens": 956,
+      "total_tokens": 2874,
+      "time_s": 9.48,
+      "cost_usd": 0.0008614
+    },
+    "dragon-rider-security-spring/src/main/java": {
+      "folder": "dragon-rider-security-spring/src/main/java",
+      "input_tokens": 1487,
+      "output_tokens": 860,
+      "total_tokens": 2347,
+      "time_s": 9.7,
+      "cost_usd": 0.0007272
+    },
+    "dragon-rider-security-spring/src/test/java": {
+      "folder": "dragon-rider-security-spring/src/test/java",
+      "input_tokens": 1401,
+      "output_tokens": 730,
+      "total_tokens": 2131,
+      "time_s": 8.84,
+      "cost_usd": 0.000645
+    },
+    "dragon-rider-security-spring/src/test/resources": {
+      "folder": "dragon-rider-security-spring/src/test/resources",
+      "input_tokens": 2629,
+      "output_tokens": 878,
+      "total_tokens": 3507,
+      "time_s": 10.23,
+      "cost_usd": 0.0009645999999999999
+    },
+    "dragon-rider-store-council-seal/src/main/java": {
+      "folder": "dragon-rider-store-council-seal/src/main/java",
+      "input_tokens": 1510,
+      "output_tokens": 951,
+      "total_tokens": 2461,
+      "time_s": 10.09,
+      "cost_usd": 0.0007773000000000001
+    },
+    "dragon-rider-store-council-seal/src/test/java": {
+      "folder": "dragon-rider-store-council-seal/src/test/java",
+      "input_tokens": 1330,
+      "output_tokens": 757,
+      "total_tokens": 2087,
+      "time_s": 7.76,
+      "cost_usd": 0.0006443
+    },
+    "dragon-rider-rune-ward/src/test/resources": {
+      "folder": "dragon-rider-rune-ward/src/test/resources",
+      "input_tokens": 6042,
+      "output_tokens": 2480,
+      "total_tokens": 8522,
+      "time_s": 15.24,
+      "cost_usd": 0.0024482
+    },
+    "dragon-rider-store-council-seal/src/test/resources": {
+      "folder": "dragon-rider-store-council-seal/src/test/resources",
+      "input_tokens": 2517,
+      "output_tokens": 999,
+      "total_tokens": 3516,
+      "time_s": 8.32,
+      "cost_usd": 0.0010027
+    },
+    "dragon-rider-store-dragon-hoard/src/main/java": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main/java",
+      "input_tokens": 1356,
+      "output_tokens": 786,
+      "total_tokens": 2142,
+      "time_s": 8.46,
+      "cost_usd": 0.0006640000000000001
+    },
+    "dragon-rider-core/src/test/resources": {
+      "folder": "dragon-rider-core/src/test/resources",
+      "input_tokens": 32402,
+      "output_tokens": 5232,
+      "total_tokens": 37634,
+      "time_s": 30.13,
+      "cost_usd": 0.009096199999999999
+    },
+    "dragon-rider-store-dragon-hoard/src/test/java": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test/java",
+      "input_tokens": 1493,
+      "output_tokens": 807,
+      "total_tokens": 2300,
+      "time_s": 8.42,
+      "cost_usd": 0.0007019
+    },
+    "dragon-rider-store-ember-forge/src/main/java": {
+      "folder": "dragon-rider-store-ember-forge/src/main/java",
+      "input_tokens": 1509,
+      "output_tokens": 1160,
+      "total_tokens": 2669,
+      "time_s": 9.88,
+      "cost_usd": 0.0008816000000000001
+    },
+    "dragon-rider-store-ember-forge/src/test/java": {
+      "folder": "dragon-rider-store-ember-forge/src/test/java",
+      "input_tokens": 1475,
+      "output_tokens": 1238,
+      "total_tokens": 2713,
+      "time_s": 10.29,
+      "cost_usd": 0.0009138
+    },
+    "dragon-rider-store-dragon-hoard/src/test/resources": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test/resources",
+      "input_tokens": 1855,
+      "output_tokens": 1836,
+      "total_tokens": 3691,
+      "time_s": 12.93,
+      "cost_usd": 0.0012888
+    },
+    "dragon-rider-store-ember-ledger/src/main/java": {
+      "folder": "dragon-rider-store-ember-ledger/src/main/java",
+      "input_tokens": 1341,
+      "output_tokens": 1022,
+      "total_tokens": 2363,
+      "time_s": 9.75,
+      "cost_usd": 0.000779
+    },
+    "dragon-rider-store-ember-ledger/src/test/java": {
+      "folder": "dragon-rider-store-ember-ledger/src/test/java",
+      "input_tokens": 1337,
+      "output_tokens": 924,
+      "total_tokens": 2261,
+      "time_s": 9.03,
+      "cost_usd": 0.0007292
+    },
+    "dragon-rider-store-ember-forge/src/test/resources": {
+      "folder": "dragon-rider-store-ember-forge/src/test/resources",
+      "input_tokens": 2518,
+      "output_tokens": 1813,
+      "total_tokens": 4331,
+      "time_s": 12.96,
+      "cost_usd": 0.0014099
+    },
+    "dragon-rider-store-goblin-vault/src/main/java": {
+      "folder": "dragon-rider-store-goblin-vault/src/main/java",
+      "input_tokens": 1391,
+      "output_tokens": 1136,
+      "total_tokens": 2527,
+      "time_s": 9.38,
+      "cost_usd": 0.0008460000000000001
+    },
+    "dragon-rider-store-goblin-vault/src/test/java": {
+      "folder": "dragon-rider-store-goblin-vault/src/test/java",
+      "input_tokens": 1467,
+      "output_tokens": 851,
+      "total_tokens": 2318,
+      "time_s": 9.1,
+      "cost_usd": 0.0007187000000000001
+    },
+    "dragon-rider-store-ember-ledger/src/test/resources": {
+      "folder": "dragon-rider-store-ember-ledger/src/test/resources",
+      "input_tokens": 2955,
+      "output_tokens": 1407,
+      "total_tokens": 4362,
+      "time_s": 11.3,
+      "cost_usd": 0.0012943
+    },
+    "dragon-rider-store-goblin-vault/src/test/resources": {
+      "folder": "dragon-rider-store-goblin-vault/src/test/resources",
+      "input_tokens": 2997,
+      "output_tokens": 958,
+      "total_tokens": 3955,
+      "time_s": 9.31,
+      "cost_usd": 0.0010782
+    },
+    "dragon-rider-store-guild-charter/src/main/java": {
+      "folder": "dragon-rider-store-guild-charter/src/main/java",
+      "input_tokens": 1614,
+      "output_tokens": 1455,
+      "total_tokens": 3069,
+      "time_s": 10.62,
+      "cost_usd": 0.0010501
+    },
+    "dragon-rider-store-guild-charter/src/test/java": {
+      "folder": "dragon-rider-store-guild-charter/src/test/java",
+      "input_tokens": 1797,
+      "output_tokens": 1118,
+      "total_tokens": 2915,
+      "time_s": 9.51,
+      "cost_usd": 0.0009182000000000001
+    },
+    "dragon-rider-store-guild-charter/src/test/resources": {
+      "folder": "dragon-rider-store-guild-charter/src/test/resources",
+      "input_tokens": 2954,
+      "output_tokens": 1290,
+      "total_tokens": 4244,
+      "time_s": 10.15,
+      "cost_usd": 0.0012356
+    },
+    "dragon-rider-store-knot-weaver/src/test/java": {
+      "folder": "dragon-rider-store-knot-weaver/src/test/java",
+      "input_tokens": 1278,
+      "output_tokens": 930,
+      "total_tokens": 2208,
+      "time_s": 9.78,
+      "cost_usd": 0.0007204000000000001
+    },
+    "dragon-rider-store-knot-weaver/src/main/java": {
+      "folder": "dragon-rider-store-knot-weaver/src/main/java",
+      "input_tokens": 1432,
+      "output_tokens": 1309,
+      "total_tokens": 2741,
+      "time_s": 11.26,
+      "cost_usd": 0.0009407
+    },
+    "dragon-rider-store-phoenix-nest/src/test/java": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/java",
+      "input_tokens": 1578,
+      "output_tokens": 929,
+      "total_tokens": 2507,
+      "time_s": 9.95,
+      "cost_usd": 0.0007799
+    },
+    "dragon-rider-store-phoenix-nest/src/test/resources": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test/resources",
+      "input_tokens": 2623,
+      "output_tokens": 829,
+      "total_tokens": 3452,
+      "time_s": 10.07,
+      "cost_usd": 0.0009389000000000001
+    },
+    "dragon-rider-store-raven-roost/src/test/java": {
+      "folder": "dragon-rider-store-raven-roost/src/test/java",
+      "input_tokens": 1499,
+      "output_tokens": 531,
+      "total_tokens": 2030,
+      "time_s": 7.01,
+      "cost_usd": 0.0005651
+    },
+    "dragon-rider-store-raven-roost/src/main/java": {
+      "folder": "dragon-rider-store-raven-roost/src/main/java",
+      "input_tokens": 2041,
+      "output_tokens": 1959,
+      "total_tokens": 4000,
+      "time_s": 12.39,
+      "cost_usd": 0.0013874999999999998
+    },
+    "dragon-rider-store-phoenix-nest/src/main/java": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main/java",
+      "input_tokens": 1981,
+      "output_tokens": 1889,
+      "total_tokens": 3870,
+      "time_s": 13.54,
+      "cost_usd": 0.0013405000000000001
+    },
+    "dragon-rider-store-rune-coffer/src/main/java": {
+      "folder": "dragon-rider-store-rune-coffer/src/main/java",
+      "input_tokens": 1492,
+      "output_tokens": 866,
+      "total_tokens": 2358,
+      "time_s": 8.66,
+      "cost_usd": 0.0007312
+    },
+    "dragon-rider-store-raven-roost/src/test/resources": {
+      "folder": "dragon-rider-store-raven-roost/src/test/resources",
+      "input_tokens": 4547,
+      "output_tokens": 1540,
+      "total_tokens": 6087,
+      "time_s": 10.38,
+      "cost_usd": 0.0016792
+    },
+    "dragon-rider-store-knot-weaver/src/test/resources": {
+      "folder": "dragon-rider-store-knot-weaver/src/test/resources",
+      "input_tokens": 6009,
+      "output_tokens": 2571,
+      "total_tokens": 8580,
+      "time_s": 17.05,
+      "cost_usd": 0.0024871
+    },
+    "dragon-rider-store-rune-coffer/src/test/java": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/java",
+      "input_tokens": 1579,
+      "output_tokens": 933,
+      "total_tokens": 2512,
+      "time_s": 9.44,
+      "cost_usd": 0.0007821
+    },
+    "dragon-rider-store-rune-coffer/src/test/resources": {
+      "folder": "dragon-rider-store-rune-coffer/src/test/resources",
+      "input_tokens": 3856,
+      "output_tokens": 1304,
+      "total_tokens": 5160,
+      "time_s": 10.64,
+      "cost_usd": 0.001423
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test/java": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test/java",
+      "input_tokens": 1512,
+      "output_tokens": 616,
+      "total_tokens": 2128,
+      "time_s": 8.94,
+      "cost_usd": 0.0006102
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main/java": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main/java",
+      "input_tokens": 1460,
+      "output_tokens": 983,
+      "total_tokens": 2443,
+      "time_s": 9.95,
+      "cost_usd": 0.0007833
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main/java": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main/java",
+      "input_tokens": 1236,
+      "output_tokens": 641,
+      "total_tokens": 1877,
+      "time_s": 8.59,
+      "cost_usd": 0.0005675000000000001
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test/resources": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test/resources",
+      "input_tokens": 1859,
+      "output_tokens": 1025,
+      "total_tokens": 2884,
+      "time_s": 10.41,
+      "cost_usd": 0.0008841000000000001
+    },
+    "dragon-rider-store-sorceress-chronicle/src/test/java": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/test/java",
+      "input_tokens": 1519,
+      "output_tokens": 701,
+      "total_tokens": 2220,
+      "time_s": 8.48,
+      "cost_usd": 0.0006541
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/java": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/java",
+      "input_tokens": 1421,
+      "output_tokens": 921,
+      "total_tokens": 2342,
+      "time_s": 9.49,
+      "cost_usd": 0.0007445
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main/resources": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main/resources",
+      "input_tokens": 1975,
+      "output_tokens": 1570,
+      "total_tokens": 3545,
+      "time_s": 12.23,
+      "cost_usd": 0.0011798
+    },
+    "dragon-rider-store-spring-sky-charter/src/main/resources": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main/resources",
+      "input_tokens": 1413,
+      "output_tokens": 952,
+      "total_tokens": 2365,
+      "time_s": 10.01,
+      "cost_usd": 0.0007584
+    },
+    "dragon-rider-store-sorceress-chronicle/src/test/resources": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/test/resources",
+      "input_tokens": 3250,
+      "output_tokens": 1700,
+      "total_tokens": 4950,
+      "time_s": 12.35,
+      "cost_usd": 0.0014998
+    },
+    "dragon-rider-store-storm-forge/src/test/java": {
+      "folder": "dragon-rider-store-storm-forge/src/test/java",
+      "input_tokens": 1378,
+      "output_tokens": 744,
+      "total_tokens": 2122,
+      "time_s": 9.09,
+      "cost_usd": 0.0006474
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/main/java": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/main/java",
+      "input_tokens": 1531,
+      "output_tokens": 683,
+      "total_tokens": 2214,
+      "time_s": 9.26,
+      "cost_usd": 0.0006475000000000001
+    },
+    "dragon-rider-store-storm-forge/src/main/java": {
+      "folder": "dragon-rider-store-storm-forge/src/main/java",
+      "input_tokens": 1772,
+      "output_tokens": 1737,
+      "total_tokens": 3509,
+      "time_s": 12.44,
+      "cost_usd": 0.0012227000000000002
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test/java": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test/java",
+      "input_tokens": 1453,
+      "output_tokens": 1121,
+      "total_tokens": 2574,
+      "time_s": 10.78,
+      "cost_usd": 0.0008509
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test/resources": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test/resources",
+      "input_tokens": 1660,
+      "output_tokens": 1057,
+      "total_tokens": 2717,
+      "time_s": 10.88,
+      "cost_usd": 0.0008603
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/java": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/java",
+      "input_tokens": 1369,
+      "output_tokens": 789,
+      "total_tokens": 2158,
+      "time_s": 10.21,
+      "cost_usd": 0.0006681
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/site/resources": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/site/resources",
+      "input_tokens": 1300,
+      "output_tokens": 530,
+      "total_tokens": 1830,
+      "time_s": 9.75,
+      "cost_usd": 0.0005248
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main/config": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main/config",
+      "input_tokens": 1687,
+      "output_tokens": 1140,
+      "total_tokens": 2827,
+      "time_s": 11.96,
+      "cost_usd": 0.0009072
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/java": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/java",
+      "input_tokens": 1287,
+      "output_tokens": 528,
+      "total_tokens": 1815,
+      "time_s": 10.14,
+      "cost_usd": 0.0005212000000000001
+    },
+    "dragon-rider-store-storm-forge/src/test/resources": {
+      "folder": "dragon-rider-store-storm-forge/src/test/resources",
+      "input_tokens": 5197,
+      "output_tokens": 3596,
+      "total_tokens": 8793,
+      "time_s": 19.42,
+      "cost_usd": 0.0028372
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/site/xdoc": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/site/xdoc",
+      "input_tokens": 2059,
+      "output_tokens": 937,
+      "total_tokens": 2996,
+      "time_s": 11.89,
+      "cost_usd": 0.0008801
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test/resources": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test/resources",
+      "input_tokens": 1605,
+      "output_tokens": 776,
+      "total_tokens": 2381,
+      "time_s": 10.43,
+      "cost_usd": 0.0007088000000000001
+    },
+    "dragon-rider-store-titan-vault/src/main/java": {
+      "folder": "dragon-rider-store-titan-vault/src/main/java",
+      "input_tokens": 1588,
+      "output_tokens": 796,
+      "total_tokens": 2384,
+      "time_s": 10.25,
+      "cost_usd": 0.0007154
+    },
+    "dragon-rider-store-titan-vault/src/test/java": {
+      "folder": "dragon-rider-store-titan-vault/src/test/java",
+      "input_tokens": 1373,
+      "output_tokens": 1035,
+      "total_tokens": 2408,
+      "time_s": 10.85,
+      "cost_usd": 0.0007918999999999999
+    },
+    "dragon-rider-store-titan-vault/src/test/resources": {
+      "folder": "dragon-rider-store-titan-vault/src/test/resources",
+      "input_tokens": 1853,
+      "output_tokens": 1212,
+      "total_tokens": 3065,
+      "time_s": 10.71,
+      "cost_usd": 0.0009764
+    },
+    "dragon-rider-store-willow-ledger/src/test/java": {
+      "folder": "dragon-rider-store-willow-ledger/src/test/java",
+      "input_tokens": 1376,
+      "output_tokens": 610,
+      "total_tokens": 1986,
+      "time_s": 9.79,
+      "cost_usd": 0.00058
+    },
+    "dragon-rider-store-wyvern-spring/src/main/java": {
+      "folder": "dragon-rider-store-wyvern-spring/src/main/java",
+      "input_tokens": 1628,
+      "output_tokens": 652,
+      "total_tokens": 2280,
+      "time_s": 9.46,
+      "cost_usd": 0.0006514000000000001
+    },
+    "dragon-rider-store-willow-ledger/src/main/java": {
+      "folder": "dragon-rider-store-willow-ledger/src/main/java",
+      "input_tokens": 1808,
+      "output_tokens": 1578,
+      "total_tokens": 3386,
+      "time_s": 13.08,
+      "cost_usd": 0.0011504
+    },
+    "dragon-rider-store-wyvern-spring/src/test/java": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/java",
+      "input_tokens": 1381,
+      "output_tokens": 754,
+      "total_tokens": 2135,
+      "time_s": 10.06,
+      "cost_usd": 0.000653
+    },
+    "dragon-rider-store-wyvern-spring/src/test/resources": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test/resources",
+      "input_tokens": 2001,
+      "output_tokens": 1229,
+      "total_tokens": 3230,
+      "time_s": 11.36,
+      "cost_usd": 0.0010145
+    },
+    "dragon-rider-strategy-oracle-brew/src/main/java": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/main/java",
+      "input_tokens": 1334,
+      "output_tokens": 1088,
+      "total_tokens": 2422,
+      "time_s": 11.74,
+      "cost_usd": 0.0008106000000000001
+    },
+    "dragon-rider-strategy-oracle-brew/src/test/java": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test/java",
+      "input_tokens": 1553,
+      "output_tokens": 901,
+      "total_tokens": 2454,
+      "time_s": 11.64,
+      "cost_usd": 0.0007609000000000001
+    },
+    "dragon-rider-store-willow-ledger/src/test/resources": {
+      "folder": "dragon-rider-store-willow-ledger/src/test/resources",
+      "input_tokens": 12881,
+      "output_tokens": 2609,
+      "total_tokens": 15490,
+      "time_s": 17.07,
+      "cost_usd": 0.0038805000000000003
+    },
+    "dragon-rider-test/src/main/java": {
+      "folder": "dragon-rider-test/src/main/java",
+      "input_tokens": 1504,
+      "output_tokens": 757,
+      "total_tokens": 2261,
+      "time_s": 10.72,
+      "cost_usd": 0.0006791
+    },
+    "dragon-rider-test/src/test/java": {
+      "folder": "dragon-rider-test/src/test/java",
+      "input_tokens": 1535,
+      "output_tokens": 926,
+      "total_tokens": 2461,
+      "time_s": 10.05,
+      "cost_usd": 0.0007698
+    },
+    "dragon-rider-strategy-oracle-brew/src/test/resources": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test/resources",
+      "input_tokens": 2722,
+      "output_tokens": 1868,
+      "total_tokens": 4590,
+      "time_s": 15.06,
+      "cost_usd": 0.0014782000000000003
+    },
+    "dragon-rider-utils-json/src/test/java": {
+      "folder": "dragon-rider-utils-json/src/test/java",
+      "input_tokens": 1305,
+      "output_tokens": 1197,
+      "total_tokens": 2502,
+      "time_s": 10.93,
+      "cost_usd": 0.0008592999999999999
+    },
+    "dragon-rider-test/src/main/resources": {
+      "folder": "dragon-rider-test/src/main/resources",
+      "input_tokens": 3760,
+      "output_tokens": 2025,
+      "total_tokens": 5785,
+      "time_s": 15.2,
+      "cost_usd": 0.0017643
+    },
+    "dragon-rider-utils-json/src/main/java": {
+      "folder": "dragon-rider-utils-json/src/main/java",
+      "input_tokens": 1660,
+      "output_tokens": 1652,
+      "total_tokens": 3312,
+      "time_s": 13.71,
+      "cost_usd": 0.0011578
+    },
+    "dragon-rider-web/src/main/java": {
+      "folder": "dragon-rider-web/src/main/java",
+      "input_tokens": 1525,
+      "output_tokens": 904,
+      "total_tokens": 2429,
+      "time_s": 10.09,
+      "cost_usd": 0.0007568
+    },
+    "dragon-rider-web/src/test/java": {
+      "folder": "dragon-rider-web/src/test/java",
+      "input_tokens": 1510,
+      "output_tokens": 1147,
+      "total_tokens": 2657,
+      "time_s": 10.68,
+      "cost_usd": 0.0008753000000000001
+    },
+    "dragon-rider-utils-json/src/test/resources": {
+      "folder": "dragon-rider-utils-json/src/test/resources",
+      "input_tokens": 2711,
+      "output_tokens": 1894,
+      "total_tokens": 4605,
+      "time_s": 14.09,
+      "cost_usd": 0.001489
+    },
+    "dragon-rider-webapi/src/main/java": {
+      "folder": "dragon-rider-webapi/src/main/java",
+      "input_tokens": 1435,
+      "output_tokens": 1128,
+      "total_tokens": 2563,
+      "time_s": 9.9,
+      "cost_usd": 0.0008508000000000001
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/java": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/java",
+      "input_tokens": 1502,
+      "output_tokens": 834,
+      "total_tokens": 2336,
+      "time_s": 8.96,
+      "cost_usd": 0.0007172000000000001
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main/java": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main/java",
+      "input_tokens": 1651,
+      "output_tokens": 1516,
+      "total_tokens": 3167,
+      "time_s": 11.33,
+      "cost_usd": 0.001088
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test/resources": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test/resources",
+      "input_tokens": 3247,
+      "output_tokens": 1166,
+      "total_tokens": 4413,
+      "time_s": 9.72,
+      "cost_usd": 0.0012322000000000001
+    },
+    "dragon-rider-web/src/main/resources": {
+      "folder": "dragon-rider-web/src/main/resources",
+      "input_tokens": 35452,
+      "output_tokens": 4354,
+      "total_tokens": 39806,
+      "time_s": 26.56,
+      "cost_usd": 0.009267200000000001
+    },
+    "dragon-rider-core/src/license": {
+      "folder": "dragon-rider-core/src/license",
+      "input_tokens": 1102,
+      "output_tokens": 807,
+      "total_tokens": 1909,
+      "time_s": 12.25,
+      "cost_usd": 0.0006237
+    },
+    "dragon-rider-citadel-watch/src/main": {
+      "folder": "dragon-rider-citadel-watch/src/main",
+      "input_tokens": 1472,
+      "output_tokens": 892,
+      "total_tokens": 2364,
+      "time_s": 12.8,
+      "cost_usd": 0.0007402
+    },
+    "dragon-rider-herald-hall/src/main": {
+      "folder": "dragon-rider-herald-hall/src/main",
+      "input_tokens": 1413,
+      "output_tokens": 820,
+      "total_tokens": 2233,
+      "time_s": 13.27,
+      "cost_usd": 0.0006923999999999999
+    },
+    "dragon-rider-core/src/test": {
+      "folder": "dragon-rider-core/src/test",
+      "input_tokens": 3123,
+      "output_tokens": 1364,
+      "total_tokens": 4487,
+      "time_s": 14.95,
+      "cost_usd": 0.0013064
+    },
+    "dragon-rider-herald-hall/src/test": {
+      "folder": "dragon-rider-herald-hall/src/test",
+      "input_tokens": 2645,
+      "output_tokens": 1448,
+      "total_tokens": 4093,
+      "time_s": 15.62,
+      "cost_usd": 0.0012528
+    },
+    "dragon-rider-rune-ward/src/test": {
+      "folder": "dragon-rider-rune-ward/src/test",
+      "input_tokens": 3042,
+      "output_tokens": 1519,
+      "total_tokens": 4561,
+      "time_s": 15.67,
+      "cost_usd": 0.0013677
+    },
+    "dragon-rider-rune-ward/src/main": {
+      "folder": "dragon-rider-rune-ward/src/main",
+      "input_tokens": 2380,
+      "output_tokens": 1665,
+      "total_tokens": 4045,
+      "time_s": 16.05,
+      "cost_usd": 0.0013083
+    },
+    "dragon-rider-herald-hall/src/license": {
+      "folder": "dragon-rider-herald-hall/src/license",
+      "input_tokens": 1106,
+      "output_tokens": 1367,
+      "total_tokens": 2473,
+      "time_s": 16.9,
+      "cost_usd": 0.0009044999999999999
+    },
+    "dragon-rider-citadel-watch/src/test": {
+      "folder": "dragon-rider-citadel-watch/src/test",
+      "input_tokens": 2377,
+      "output_tokens": 2083,
+      "total_tokens": 4460,
+      "time_s": 17.42,
+      "cost_usd": 0.0015167
+    },
+    "dragon-rider-core/src/main": {
+      "folder": "dragon-rider-core/src/main",
+      "input_tokens": 2723,
+      "output_tokens": 2068,
+      "total_tokens": 4791,
+      "time_s": 17.75,
+      "cost_usd": 0.0015783999999999998
+    },
+    "dragon-rider-security-spring/src/main": {
+      "folder": "dragon-rider-security-spring/src/main",
+      "input_tokens": 1472,
+      "output_tokens": 902,
+      "total_tokens": 2374,
+      "time_s": 9.63,
+      "cost_usd": 0.0007452
+    },
+    "dragon-rider-store-council-seal/src/main": {
+      "folder": "dragon-rider-store-council-seal/src/main",
+      "input_tokens": 1531,
+      "output_tokens": 586,
+      "total_tokens": 2117,
+      "time_s": 9.96,
+      "cost_usd": 0.000599
+    },
+    "dragon-rider-store-dragon-hoard/src/main": {
+      "folder": "dragon-rider-store-dragon-hoard/src/main",
+      "input_tokens": 1381,
+      "output_tokens": 537,
+      "total_tokens": 1918,
+      "time_s": 10.74,
+      "cost_usd": 0.0005445000000000001
+    },
+    "dragon-rider-store-ember-forge/src/main": {
+      "folder": "dragon-rider-store-ember-forge/src/main",
+      "input_tokens": 1520,
+      "output_tokens": 676,
+      "total_tokens": 2196,
+      "time_s": 10.53,
+      "cost_usd": 0.0006418
+    },
+    "dragon-rider-store-dragon-hoard/src/test": {
+      "folder": "dragon-rider-store-dragon-hoard/src/test",
+      "input_tokens": 2144,
+      "output_tokens": 984,
+      "total_tokens": 3128,
+      "time_s": 11.24,
+      "cost_usd": 0.0009206
+    },
+    "dragon-rider-store-council-seal/src/test": {
+      "folder": "dragon-rider-store-council-seal/src/test",
+      "input_tokens": 2316,
+      "output_tokens": 1205,
+      "total_tokens": 3521,
+      "time_s": 13.0,
+      "cost_usd": 0.0010655
+    },
+    "dragon-rider-security-spring/src/test": {
+      "folder": "dragon-rider-security-spring/src/test",
+      "input_tokens": 2214,
+      "output_tokens": 2156,
+      "total_tokens": 4370,
+      "time_s": 15.22,
+      "cost_usd": 0.0015206
+    },
+    "dragon-rider-store-ember-ledger/src/main": {
+      "folder": "dragon-rider-store-ember-ledger/src/main",
+      "input_tokens": 1469,
+      "output_tokens": 1143,
+      "total_tokens": 2612,
+      "time_s": 12.95,
+      "cost_usd": 0.0008650999999999999
+    },
+    "dragon-rider-store-goblin-vault/src/main": {
+      "folder": "dragon-rider-store-goblin-vault/src/main",
+      "input_tokens": 1423,
+      "output_tokens": 581,
+      "total_tokens": 2004,
+      "time_s": 9.0,
+      "cost_usd": 0.0005749
+    },
+    "dragon-rider-store-ember-forge/src/test": {
+      "folder": "dragon-rider-store-ember-forge/src/test",
+      "input_tokens": 2648,
+      "output_tokens": 1598,
+      "total_tokens": 4246,
+      "time_s": 15.3,
+      "cost_usd": 0.0013284
+    },
+    "dragon-rider-store-ember-ledger/src/test": {
+      "folder": "dragon-rider-store-ember-ledger/src/test",
+      "input_tokens": 2200,
+      "output_tokens": 2127,
+      "total_tokens": 4327,
+      "time_s": 16.16,
+      "cost_usd": 0.0015033
+    },
+    "dragon-rider-store-goblin-vault/src/test": {
+      "folder": "dragon-rider-store-goblin-vault/src/test",
+      "input_tokens": 2435,
+      "output_tokens": 1449,
+      "total_tokens": 3884,
+      "time_s": 11.86,
+      "cost_usd": 0.0012113
+    },
+    "dragon-rider-store-guild-charter/src/main": {
+      "folder": "dragon-rider-store-guild-charter/src/main",
+      "input_tokens": 1700,
+      "output_tokens": 910,
+      "total_tokens": 2610,
+      "time_s": 9.93,
+      "cost_usd": 0.0007948
+    },
+    "dragon-rider-store-knot-weaver/src/main": {
+      "folder": "dragon-rider-store-knot-weaver/src/main",
+      "input_tokens": 1371,
+      "output_tokens": 601,
+      "total_tokens": 1972,
+      "time_s": 9.45,
+      "cost_usd": 0.0005744999999999999
+    },
+    "dragon-rider-store-phoenix-nest/src/main": {
+      "folder": "dragon-rider-store-phoenix-nest/src/main",
+      "input_tokens": 1996,
+      "output_tokens": 1126,
+      "total_tokens": 3122,
+      "time_s": 10.88,
+      "cost_usd": 0.0009620000000000001
+    },
+    "dragon-rider-store-knot-weaver/src/test": {
+      "folder": "dragon-rider-store-knot-weaver/src/test",
+      "input_tokens": 2617,
+      "output_tokens": 1616,
+      "total_tokens": 4233,
+      "time_s": 12.5,
+      "cost_usd": 0.0013312
+    },
+    "dragon-rider-store-guild-charter/src/test": {
+      "folder": "dragon-rider-store-guild-charter/src/test",
+      "input_tokens": 2438,
+      "output_tokens": 2058,
+      "total_tokens": 4496,
+      "time_s": 14.78,
+      "cost_usd": 0.0015163999999999998
+    },
+    "dragon-rider-store-raven-roost/src/test": {
+      "folder": "dragon-rider-store-raven-roost/src/test",
+      "input_tokens": 2468,
+      "output_tokens": 882,
+      "total_tokens": 3350,
+      "time_s": 9.64,
+      "cost_usd": 0.0009343999999999999
+    },
+    "dragon-rider-store-phoenix-nest/src/test": {
+      "folder": "dragon-rider-store-phoenix-nest/src/test",
+      "input_tokens": 2396,
+      "output_tokens": 1386,
+      "total_tokens": 3782,
+      "time_s": 11.7,
+      "cost_usd": 0.001172
+    },
+    "dragon-rider-store-raven-roost/src/main": {
+      "folder": "dragon-rider-store-raven-roost/src/main",
+      "input_tokens": 2047,
+      "output_tokens": 1614,
+      "total_tokens": 3661,
+      "time_s": 12.37,
+      "cost_usd": 0.0012162
+    },
+    "dragon-rider-store-rune-coffer/src/main": {
+      "folder": "dragon-rider-store-rune-coffer/src/main",
+      "input_tokens": 1500,
+      "output_tokens": 801,
+      "total_tokens": 2301,
+      "time_s": 10.09,
+      "cost_usd": 0.0007003000000000001
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/main": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/main",
+      "input_tokens": 1417,
+      "output_tokens": 1159,
+      "total_tokens": 2576,
+      "time_s": 10.36,
+      "cost_usd": 0.0008627000000000001
+    },
+    "dragon-rider-store-sorceress-chronicle/src/main": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/main",
+      "input_tokens": 2312,
+      "output_tokens": 649,
+      "total_tokens": 2961,
+      "time_s": 8.93,
+      "cost_usd": 0.0007867
+    },
+    "dragon-rider-store-rune-coffer/src/test": {
+      "folder": "dragon-rider-store-rune-coffer/src/test",
+      "input_tokens": 2856,
+      "output_tokens": 1981,
+      "total_tokens": 4837,
+      "time_s": 13.17,
+      "cost_usd": 0.0015615
+    },
+    "dragon-rider-store-shaman-scroll-v3/src/test": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src/test",
+      "input_tokens": 2073,
+      "output_tokens": 2021,
+      "total_tokens": 4094,
+      "time_s": 13.2,
+      "cost_usd": 0.0014248999999999998
+    },
+    "dragon-rider-store-spring-sky-charter/src/main": {
+      "folder": "dragon-rider-store-spring-sky-charter/src/main",
+      "input_tokens": 1860,
+      "output_tokens": 874,
+      "total_tokens": 2734,
+      "time_s": 10.33,
+      "cost_usd": 0.0008088
+    },
+    "dragon-rider-store-sorceress-chronicle/src/test": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src/test",
+      "input_tokens": 2413,
+      "output_tokens": 1509,
+      "total_tokens": 3922,
+      "time_s": 11.75,
+      "cost_usd": 0.0012369
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/main": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/main",
+      "input_tokens": 1421,
+      "output_tokens": 683,
+      "total_tokens": 2104,
+      "time_s": 9.28,
+      "cost_usd": 0.0006255
+    },
+    "dragon-rider-store-storm-forge/src/main": {
+      "folder": "dragon-rider-store-storm-forge/src/main",
+      "input_tokens": 1671,
+      "output_tokens": 1444,
+      "total_tokens": 3115,
+      "time_s": 11.95,
+      "cost_usd": 0.001056
+    },
+    "dragon-rider-store-storm-forge/src/test": {
+      "folder": "dragon-rider-store-storm-forge/src/test",
+      "input_tokens": 2609,
+      "output_tokens": 1333,
+      "total_tokens": 3942,
+      "time_s": 11.79,
+      "cost_usd": 0.0011881
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/main": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/main",
+      "input_tokens": 2256,
+      "output_tokens": 946,
+      "total_tokens": 3202,
+      "time_s": 9.7,
+      "cost_usd": 0.000924
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src/test": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src/test",
+      "input_tokens": 2126,
+      "output_tokens": 1587,
+      "total_tokens": 3713,
+      "time_s": 12.4,
+      "cost_usd": 0.0012185
+    },
+    "dragon-rider-store-titan-vault/src/main": {
+      "folder": "dragon-rider-store-titan-vault/src/main",
+      "input_tokens": 1519,
+      "output_tokens": 772,
+      "total_tokens": 2291,
+      "time_s": 8.4,
+      "cost_usd": 0.0006896000000000001
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/test": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/test",
+      "input_tokens": 2109,
+      "output_tokens": 1136,
+      "total_tokens": 3245,
+      "time_s": 10.17,
+      "cost_usd": 0.0009896
+    },
+    "dragon-rider-store-willow-ledger/src/main": {
+      "folder": "dragon-rider-store-willow-ledger/src/main",
+      "input_tokens": 1560,
+      "output_tokens": 868,
+      "total_tokens": 2428,
+      "time_s": 8.78,
+      "cost_usd": 0.0007458
+    },
+    "dragon-rider-store-willow-ledger/src/test": {
+      "folder": "dragon-rider-store-willow-ledger/src/test",
+      "input_tokens": 2774,
+      "output_tokens": 887,
+      "total_tokens": 3661,
+      "time_s": 9.62,
+      "cost_usd": 0.0009981
+    },
+    "dragon-rider-store-wyvern-spring/src/main": {
+      "folder": "dragon-rider-store-wyvern-spring/src/main",
+      "input_tokens": 1447,
+      "output_tokens": 611,
+      "total_tokens": 2058,
+      "time_s": 8.6,
+      "cost_usd": 0.0005947000000000001
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src/site": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src/site",
+      "input_tokens": 5052,
+      "output_tokens": 2189,
+      "total_tokens": 7241,
+      "time_s": 14.58,
+      "cost_usd": 0.0021047
+    },
+    "dragon-rider-store-titan-vault/src/test": {
+      "folder": "dragon-rider-store-titan-vault/src/test",
+      "input_tokens": 2263,
+      "output_tokens": 1442,
+      "total_tokens": 3705,
+      "time_s": 10.8,
+      "cost_usd": 0.0011734
+    },
+    "dragon-rider-store-wyvern-spring/src/test": {
+      "folder": "dragon-rider-store-wyvern-spring/src/test",
+      "input_tokens": 2207,
+      "output_tokens": 1068,
+      "total_tokens": 3275,
+      "time_s": 9.78,
+      "cost_usd": 0.0009752
+    },
+    "dragon-rider-strategy-oracle-brew/src/main": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/main",
+      "input_tokens": 1289,
+      "output_tokens": 952,
+      "total_tokens": 2241,
+      "time_s": 9.93,
+      "cost_usd": 0.0007336
+    },
+    "dragon-rider-test/src/main": {
+      "folder": "dragon-rider-test/src/main",
+      "input_tokens": 2583,
+      "output_tokens": 910,
+      "total_tokens": 3493,
+      "time_s": 9.2,
+      "cost_usd": 0.0009714
+    },
+    "dragon-rider-strategy-oracle-brew/src/test": {
+      "folder": "dragon-rider-strategy-oracle-brew/src/test",
+      "input_tokens": 2442,
+      "output_tokens": 1459,
+      "total_tokens": 3901,
+      "time_s": 11.59,
+      "cost_usd": 0.0012177
+    },
+    "dragon-rider-test/src/test": {
+      "folder": "dragon-rider-test/src/test",
+      "input_tokens": 1526,
+      "output_tokens": 1502,
+      "total_tokens": 3028,
+      "time_s": 10.73,
+      "cost_usd": 0.001056
+    },
+    "dragon-rider-utils-json/src/main": {
+      "folder": "dragon-rider-utils-json/src/main",
+      "input_tokens": 1584,
+      "output_tokens": 1429,
+      "total_tokens": 3013,
+      "time_s": 9.72,
+      "cost_usd": 0.0010311
+    },
+    "dragon-rider-webapi/src/main": {
+      "folder": "dragon-rider-webapi/src/main",
+      "input_tokens": 1421,
+      "output_tokens": 708,
+      "total_tokens": 2129,
+      "time_s": 8.4,
+      "cost_usd": 0.000638
+    },
+    "dragon-rider-web/src/test": {
+      "folder": "dragon-rider-web/src/test",
+      "input_tokens": 1433,
+      "output_tokens": 980,
+      "total_tokens": 2413,
+      "time_s": 9.7,
+      "cost_usd": 0.0007764
+    },
+    "dragon-rider-webapi-gryphon-codex/src/main": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/main",
+      "input_tokens": 1628,
+      "output_tokens": 1026,
+      "total_tokens": 2654,
+      "time_s": 9.92,
+      "cost_usd": 0.0008384
+    },
+    "dragon-rider-utils-json/src/test": {
+      "folder": "dragon-rider-utils-json/src/test",
+      "input_tokens": 2487,
+      "output_tokens": 1521,
+      "total_tokens": 4008,
+      "time_s": 11.57,
+      "cost_usd": 0.0012577
+    },
+    "src/license/apache_v2": {
+      "folder": "src/license/apache_v2",
+      "input_tokens": 3094,
+      "output_tokens": 514,
+      "total_tokens": 3608,
+      "time_s": 6.55,
+      "cost_usd": 0.0008756
+    },
+    "dragon-rider-web/src/main": {
+      "folder": "dragon-rider-web/src/main",
+      "input_tokens": 2820,
+      "output_tokens": 1752,
+      "total_tokens": 4572,
+      "time_s": 12.45,
+      "cost_usd": 0.0014398000000000002
+    },
+    "dragon-rider-webapi-gryphon-codex/src/test": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src/test",
+      "input_tokens": 2707,
+      "output_tokens": 1469,
+      "total_tokens": 4176,
+      "time_s": 9.91,
+      "cost_usd": 0.0012757
+    },
+    "dragon-rider-store-ember-forge/src": {
+      "folder": "dragon-rider-store-ember-forge/src",
+      "input_tokens": 1793,
+      "output_tokens": 844,
+      "total_tokens": 2637,
+      "time_s": 10.93,
+      "cost_usd": 0.0007804000000000001
+    },
+    "dragon-rider-store-council-seal/src": {
+      "folder": "dragon-rider-store-council-seal/src",
+      "input_tokens": 1856,
+      "output_tokens": 823,
+      "total_tokens": 2679,
+      "time_s": 11.55,
+      "cost_usd": 0.0007825
+    },
+    "dragon-rider-rune-ward/src": {
+      "folder": "dragon-rider-rune-ward/src",
+      "input_tokens": 2281,
+      "output_tokens": 1047,
+      "total_tokens": 3328,
+      "time_s": 11.63,
+      "cost_usd": 0.0009795000000000001
+    },
+    "dragon-rider-core/src": {
+      "folder": "dragon-rider-core/src",
+      "input_tokens": 2651,
+      "output_tokens": 965,
+      "total_tokens": 3616,
+      "time_s": 11.82,
+      "cost_usd": 0.0010125
+    },
+    "dragon-rider-security-spring/src": {
+      "folder": "dragon-rider-security-spring/src",
+      "input_tokens": 2163,
+      "output_tokens": 986,
+      "total_tokens": 3149,
+      "time_s": 12.02,
+      "cost_usd": 0.0009254
+    },
+    "dragon-rider-store-ember-ledger/src": {
+      "folder": "dragon-rider-store-ember-ledger/src",
+      "input_tokens": 2072,
+      "output_tokens": 1089,
+      "total_tokens": 3161,
+      "time_s": 12.66,
+      "cost_usd": 0.0009586999999999999
+    },
+    "dragon-rider-citadel-watch/src": {
+      "folder": "dragon-rider-citadel-watch/src",
+      "input_tokens": 2009,
+      "output_tokens": 1086,
+      "total_tokens": 3095,
+      "time_s": 12.78,
+      "cost_usd": 0.0009446000000000001
+    },
+    "dragon-rider-store-dragon-hoard/src": {
+      "folder": "dragon-rider-store-dragon-hoard/src",
+      "input_tokens": 1931,
+      "output_tokens": 1315,
+      "total_tokens": 3246,
+      "time_s": 13.07,
+      "cost_usd": 0.0010435
+    },
+    "dragon-rider-store-goblin-vault/src": {
+      "folder": "dragon-rider-store-goblin-vault/src",
+      "input_tokens": 1982,
+      "output_tokens": 1930,
+      "total_tokens": 3912,
+      "time_s": 16.11,
+      "cost_usd": 0.0013612000000000001
+    },
+    "dragon-rider-herald-hall/src": {
+      "folder": "dragon-rider-herald-hall/src",
+      "input_tokens": 2605,
+      "output_tokens": 2355,
+      "total_tokens": 4960,
+      "time_s": 18.31,
+      "cost_usd": 0.0016982999999999998
+    },
+    "dragon-rider-store-guild-charter/src": {
+      "folder": "dragon-rider-store-guild-charter/src",
+      "input_tokens": 2107,
+      "output_tokens": 949,
+      "total_tokens": 3056,
+      "time_s": 9.56,
+      "cost_usd": 0.0008957
+    },
+    "dragon-rider-store-phoenix-nest/src": {
+      "folder": "dragon-rider-store-phoenix-nest/src",
+      "input_tokens": 1893,
+      "output_tokens": 1184,
+      "total_tokens": 3077,
+      "time_s": 10.7,
+      "cost_usd": 0.0009704
+    },
+    "dragon-rider-store-knot-weaver/src": {
+      "folder": "dragon-rider-store-knot-weaver/src",
+      "input_tokens": 1848,
+      "output_tokens": 1475,
+      "total_tokens": 3323,
+      "time_s": 11.42,
+      "cost_usd": 0.0011069
+    },
+    "dragon-rider-store-rune-coffer/src": {
+      "folder": "dragon-rider-store-rune-coffer/src",
+      "input_tokens": 1996,
+      "output_tokens": 1220,
+      "total_tokens": 3216,
+      "time_s": 11.0,
+      "cost_usd": 0.001009
+    },
+    "dragon-rider-store-shaman-scroll-v3/src": {
+      "folder": "dragon-rider-store-shaman-scroll-v3/src",
+      "input_tokens": 2039,
+      "output_tokens": 752,
+      "total_tokens": 2791,
+      "time_s": 10.63,
+      "cost_usd": 0.0007836
+    },
+    "dragon-rider-store-sorceress-chronicle/src": {
+      "folder": "dragon-rider-store-sorceress-chronicle/src",
+      "input_tokens": 2091,
+      "output_tokens": 923,
+      "total_tokens": 3014,
+      "time_s": 10.71,
+      "cost_usd": 0.0008795000000000001
+    },
+    "dragon-rider-store-raven-roost/src": {
+      "folder": "dragon-rider-store-raven-roost/src",
+      "input_tokens": 2345,
+      "output_tokens": 1855,
+      "total_tokens": 4200,
+      "time_s": 13.03,
+      "cost_usd": 0.0013963
+    },
+    "dragon-rider-store-spring-sky-charter/src": {
+      "folder": "dragon-rider-store-spring-sky-charter/src",
+      "input_tokens": 1633,
+      "output_tokens": 1318,
+      "total_tokens": 2951,
+      "time_s": 12.16,
+      "cost_usd": 0.0009854
+    },
+    "dragon-rider-store-storm-forge/src": {
+      "folder": "dragon-rider-store-storm-forge/src",
+      "input_tokens": 2279,
+      "output_tokens": 1053,
+      "total_tokens": 3332,
+      "time_s": 10.59,
+      "cost_usd": 0.0009821
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault/src": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault/src",
+      "input_tokens": 3150,
+      "output_tokens": 1109,
+      "total_tokens": 4259,
+      "time_s": 9.02,
+      "cost_usd": 0.0011843000000000001
+    },
+    "dragon-rider-store-titan-hold-griffin-seal/src": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal/src",
+      "input_tokens": 2069,
+      "output_tokens": 1729,
+      "total_tokens": 3798,
+      "time_s": 11.91,
+      "cost_usd": 0.0012781
+    },
+    "dragon-rider-store-titan-vault/src": {
+      "folder": "dragon-rider-store-titan-vault/src",
+      "input_tokens": 2127,
+      "output_tokens": 968,
+      "total_tokens": 3095,
+      "time_s": 10.17,
+      "cost_usd": 0.0009092
+    },
+    "dragon-rider-store-wyvern-spring/src": {
+      "folder": "dragon-rider-store-wyvern-spring/src",
+      "input_tokens": 2002,
+      "output_tokens": 1026,
+      "total_tokens": 3028,
+      "time_s": 10.09,
+      "cost_usd": 0.0009132000000000001
+    },
+    "dragon-rider-test/src": {
+      "folder": "dragon-rider-test/src",
+      "input_tokens": 1850,
+      "output_tokens": 1064,
+      "total_tokens": 2914,
+      "time_s": 10.65,
+      "cost_usd": 0.0009018000000000001
+    },
+    "dragon-rider-utils-json/src": {
+      "folder": "dragon-rider-utils-json/src",
+      "input_tokens": 2027,
+      "output_tokens": 585,
+      "total_tokens": 2612,
+      "time_s": 9.62,
+      "cost_usd": 0.0006977
+    },
+    "dragon-rider-store-willow-ledger/src": {
+      "folder": "dragon-rider-store-willow-ledger/src",
+      "input_tokens": 2042,
+      "output_tokens": 1087,
+      "total_tokens": 3129,
+      "time_s": 11.85,
+      "cost_usd": 0.0009517000000000001
+    },
+    "dragon-rider-strategy-oracle-brew/src": {
+      "folder": "dragon-rider-strategy-oracle-brew/src",
+      "input_tokens": 2156,
+      "output_tokens": 1093,
+      "total_tokens": 3249,
+      "time_s": 11.8,
+      "cost_usd": 0.0009775
+    },
+    "dragon-rider-webapi/src": {
+      "folder": "dragon-rider-webapi/src",
+      "input_tokens": 1453,
+      "output_tokens": 803,
+      "total_tokens": 2256,
+      "time_s": 10.07,
+      "cost_usd": 0.0006919000000000001
+    },
+    "dragon-rider-web/src": {
+      "folder": "dragon-rider-web/src",
+      "input_tokens": 1921,
+      "output_tokens": 1084,
+      "total_tokens": 3005,
+      "time_s": 11.78,
+      "cost_usd": 0.000926
+    },
+    "src/license": {
+      "folder": "src/license",
+      "input_tokens": 1339,
+      "output_tokens": 387,
+      "total_tokens": 1726,
+      "time_s": 7.26,
+      "cost_usd": 0.00046110000000000004
+    },
+    "dragon-rider-webapi-gryphon-codex/src": {
+      "folder": "dragon-rider-webapi-gryphon-codex/src",
+      "input_tokens": 2148,
+      "output_tokens": 893,
+      "total_tokens": 3041,
+      "time_s": 9.47,
+      "cost_usd": 0.0008759
+    },
+    "dragon-rider-store-council-seal": {
+      "folder": "dragon-rider-store-council-seal",
+      "input_tokens": 3683,
+      "output_tokens": 1431,
+      "total_tokens": 5114,
+      "time_s": 13.45,
+      "cost_usd": 0.0014519
+    },
+    "dragon-rider-store-ember-forge": {
+      "folder": "dragon-rider-store-ember-forge",
+      "input_tokens": 3077,
+      "output_tokens": 1258,
+      "total_tokens": 4335,
+      "time_s": 13.46,
+      "cost_usd": 0.0012442
+    },
+    "dragon-rider-rune-ward": {
+      "folder": "dragon-rider-rune-ward",
+      "input_tokens": 2809,
+      "output_tokens": 1356,
+      "total_tokens": 4165,
+      "time_s": 14.64,
+      "cost_usd": 0.0012396
+    },
+    "dragon-rider-store-ember-ledger": {
+      "folder": "dragon-rider-store-ember-ledger",
+      "input_tokens": 3105,
+      "output_tokens": 1825,
+      "total_tokens": 4930,
+      "time_s": 15.02,
+      "cost_usd": 0.0015333
+    },
+    "dragon-rider-core": {
+      "folder": "dragon-rider-core",
+      "input_tokens": 2775,
+      "output_tokens": 1805,
+      "total_tokens": 4580,
+      "time_s": 15.33,
+      "cost_usd": 0.0014573
+    },
+    "dragon-rider-store-dragon-hoard": {
+      "folder": "dragon-rider-store-dragon-hoard",
+      "input_tokens": 3253,
+      "output_tokens": 1834,
+      "total_tokens": 5087,
+      "time_s": 15.97,
+      "cost_usd": 0.0015674
+    },
+    "dragon-rider-citadel-watch": {
+      "folder": "dragon-rider-citadel-watch",
+      "input_tokens": 4430,
+      "output_tokens": 1918,
+      "total_tokens": 6348,
+      "time_s": 17.16,
+      "cost_usd": 0.0018448
+    },
+    "dragon-rider-security-spring": {
+      "folder": "dragon-rider-security-spring",
+      "input_tokens": 3022,
+      "output_tokens": 2441,
+      "total_tokens": 5463,
+      "time_s": 19.54,
+      "cost_usd": 0.0018246999999999998
+    },
+    "dragon-rider-store-goblin-vault": {
+      "folder": "dragon-rider-store-goblin-vault",
+      "input_tokens": 5139,
+      "output_tokens": 3553,
+      "total_tokens": 8692,
+      "time_s": 21.51,
+      "cost_usd": 0.0028041000000000003
+    },
+    "dragon-rider-herald-hall": {
+      "folder": "dragon-rider-herald-hall",
+      "input_tokens": 3784,
+      "output_tokens": 3562,
+      "total_tokens": 7346,
+      "time_s": 22.87,
+      "cost_usd": 0.0025376
+    },
+    "dragon-rider-store-guild-charter": {
+      "folder": "dragon-rider-store-guild-charter",
+      "input_tokens": 2849,
+      "output_tokens": 1598,
+      "total_tokens": 4447,
+      "time_s": 10.51,
+      "cost_usd": 0.0013686000000000002
+    },
+    "dragon-rider-store-phoenix-nest": {
+      "folder": "dragon-rider-store-phoenix-nest",
+      "input_tokens": 3448,
+      "output_tokens": 1731,
+      "total_tokens": 5179,
+      "time_s": 11.52,
+      "cost_usd": 0.0015549000000000001
+    },
+    "dragon-rider-store-shaman-scroll-v3": {
+      "folder": "dragon-rider-store-shaman-scroll-v3",
+      "input_tokens": 2916,
+      "output_tokens": 1436,
+      "total_tokens": 4352,
+      "time_s": 11.05,
+      "cost_usd": 0.001301
+    },
+    "dragon-rider-store-rune-coffer": {
+      "folder": "dragon-rider-store-rune-coffer",
+      "input_tokens": 3837,
+      "output_tokens": 2451,
+      "total_tokens": 6288,
+      "time_s": 14.87,
+      "cost_usd": 0.0019927
+    },
+    "dragon-rider-store-storm-forge": {
+      "folder": "dragon-rider-store-storm-forge",
+      "input_tokens": 3243,
+      "output_tokens": 1502,
+      "total_tokens": 4745,
+      "time_s": 9.8,
+      "cost_usd": 0.0013994
+    },
+    "dragon-rider-store-spring-sky-charter": {
+      "folder": "dragon-rider-store-spring-sky-charter",
+      "input_tokens": 3293,
+      "output_tokens": 1871,
+      "total_tokens": 5164,
+      "time_s": 11.83,
+      "cost_usd": 0.0015939
+    },
+    "dragon-rider-store-raven-roost": {
+      "folder": "dragon-rider-store-raven-roost",
+      "input_tokens": 5018,
+      "output_tokens": 2942,
+      "total_tokens": 7960,
+      "time_s": 17.0,
+      "cost_usd": 0.0024744
+    },
+    "dragon-rider-store-titan-hold-phoenix-vault": {
+      "folder": "dragon-rider-store-titan-hold-phoenix-vault",
+      "input_tokens": 3417,
+      "output_tokens": 1503,
+      "total_tokens": 4920,
+      "time_s": 9.64,
+      "cost_usd": 0.0014347000000000001
+    },
+    "dragon-rider-store-sorceress-chronicle": {
+      "folder": "dragon-rider-store-sorceress-chronicle",
+      "input_tokens": 3371,
+      "output_tokens": 3180,
+      "total_tokens": 6551,
+      "time_s": 17.78,
+      "cost_usd": 0.002264
+    },
+    "dragon-rider-store-titan-hold-griffin-seal": {
+      "folder": "dragon-rider-store-titan-hold-griffin-seal",
+      "input_tokens": 3175,
+      "output_tokens": 2031,
+      "total_tokens": 5206,
+      "time_s": 12.12,
+      "cost_usd": 0.0016503
+    },
+    "dragon-rider-store-knot-weaver": {
+      "folder": "dragon-rider-store-knot-weaver",
+      "input_tokens": 7340,
+      "output_tokens": 4566,
+      "total_tokens": 11906,
+      "time_s": 21.87,
+      "cost_usd": 0.0037508000000000003
+    },
+    "dragon-rider-store-titan-vault": {
+      "folder": "dragon-rider-store-titan-vault",
+      "input_tokens": 3855,
+      "output_tokens": 2156,
+      "total_tokens": 6011,
+      "time_s": 12.4,
+      "cost_usd": 0.0018487999999999998
+    },
+    "dragon-rider-store-wyvern-spring": {
+      "folder": "dragon-rider-store-wyvern-spring",
+      "input_tokens": 3424,
+      "output_tokens": 1308,
+      "total_tokens": 4732,
+      "time_s": 9.04,
+      "cost_usd": 0.0013386000000000001
+    },
+    "dragon-rider-store-willow-ledger": {
+      "folder": "dragon-rider-store-willow-ledger",
+      "input_tokens": 3046,
+      "output_tokens": 2335,
+      "total_tokens": 5381,
+      "time_s": 12.59,
+      "cost_usd": 0.0017764999999999999
+    },
+    "dragon-rider-utils-json": {
+      "folder": "dragon-rider-utils-json",
+      "input_tokens": 2517,
+      "output_tokens": 1296,
+      "total_tokens": 3813,
+      "time_s": 10.22,
+      "cost_usd": 0.0011512
+    },
+    "dragon-rider-strategy-oracle-brew": {
+      "folder": "dragon-rider-strategy-oracle-brew",
+      "input_tokens": 2973,
+      "output_tokens": 1819,
+      "total_tokens": 4792,
+      "time_s": 12.21,
+      "cost_usd": 0.0015039
+    },
+    "src": {
+      "folder": "src",
+      "input_tokens": 1419,
+      "output_tokens": 1019,
+      "total_tokens": 2438,
+      "time_s": 9.16,
+      "cost_usd": 0.0007930999999999999
+    },
+    "dragon-rider-test": {
+      "folder": "dragon-rider-test",
+      "input_tokens": 2782,
+      "output_tokens": 2351,
+      "total_tokens": 5133,
+      "time_s": 14.18,
+      "cost_usd": 0.0017316999999999996
+    },
+    "dragon-rider-web": {
+      "folder": "dragon-rider-web",
+      "input_tokens": 3470,
+      "output_tokens": 1736,
+      "total_tokens": 5206,
+      "time_s": 12.13,
+      "cost_usd": 0.0015618
+    },
+    "dragon-rider-webapi-gryphon-codex": {
+      "folder": "dragon-rider-webapi-gryphon-codex",
+      "input_tokens": 4716,
+      "output_tokens": 2043,
+      "total_tokens": 6759,
+      "time_s": 13.15,
+      "cost_usd": 0.0019645
+    },
+    "dragon-rider-webapi": {
+      "folder": "dragon-rider-webapi",
+      "input_tokens": 2761,
+      "output_tokens": 2435,
+      "total_tokens": 5196,
+      "time_s": 14.07,
+      "cost_usd": 0.0017695
+    },
+    ".": {
+      "folder": ".",
+      "input_tokens": 32131,
+      "output_tokens": 6253,
+      "total_tokens": 38384,
+      "time_s": 27.44,
+      "cost_usd": 0.0095525
+    }
+  },
+  "model_alias": "haiku",
+  "repo": "data/dragon-rider",
+  "updated_at": "2026-12-03T19:34:59+00:00",
+  "totals": {
+    "folders": 552,
+    "total_tokens": 3034438,
+    "time_s_sum": 6984.9,
+    "cost_usd": 0.8641
+  }
+}
