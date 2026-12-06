@@ -45,3 +45,19 @@
 | OS7. Consistency across requirements - consistent language and vocabulary, no semantically contradictive/conflicting requirements | Yes | 0.33 | |
 | OS8. Completeness - Make sure not to ignore requirements from the input documents | Yes | 0.33 | |
 | OS9. Blacklist - if an identified requirement is discarded because it is confiting, or nonsensical, it should also be recorded in separate section with explanation why it was discarded | Yes | 0.33 | |
+
+# Week 05 Designing
+- Awarded: 5b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 1.5b
+- Commentary: I like the initial requirements analysis - per-area grouping and open questions are great foundations; good that the assumptions are explicitly formulated - this enables easy tracing if any of them turns out to be wrong; an alternative would be to leave those questions open or to represent the architecture as a decision tree; the discussion is very nicely detailed; I appreciate the deep dive into the very specific chatbot functionality
+
+## Task 2
+- Awarded: 1.5b
+- Commentary: iterations are great; cool that you made 9(!); fantastic that you structurized the decision rationale like you did, that definitely stands out; the extra GDPR document is a cool idea; notethat for the chatbot, it would be interesting (in practice necessary) to explore EU AI Act compliance, which makes it super difficult to deploy LLM-based systems in EU area - for example, your LLM choices would be very limited, and you would need to audit the system very attentively; even the industry does not yet properly cope with it yet (and silently ignores many items of EU AI Act, hoping they will change before anyone practically enforces them)
+
+## Task 3
+- Awarded: 2b
+- Commentary: nice, very explicit structing of the process in the skill; careful about the remark about assumed team size - it should serve only as example, in other projects there may be different important aspects, examples sometimes tend to prevent the LLM from 'thinking' in other directions; a skill replicating the initial session's outputs with less effort from user is basically what we wanted to achieve; for some, skill yielded even better results, but that differs case-to-case; cool that you provide a whole package of extra supplementary materials to the skill; skills can be refined if the quality is not satisfactory; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
