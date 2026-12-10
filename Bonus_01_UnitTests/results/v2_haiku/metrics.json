@@ -1,0 +1,129 @@
+{
+  "version": "v2_haiku",
+  "jacoco": {
+    "branches_covered": 885,
+    "branches_total": 906,
+    "branch_coverage": 97.68,
+    "line_coverage": 99.13,
+    "classes": {
+      "ExtendedBufferedReader": {
+        "branches_covered": 85,
+        "branches_total": 86
+      },
+      "Constants": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "CSVFormat.Builder": {
+        "branches_covered": 22,
+        "branches_total": 22
+      },
+      "CSVParser.CSVRecordIterator": {
+        "branches_covered": 16,
+        "branches_total": 16
+      },
+      "CSVRecord": {
+        "branches_covered": 36,
+        "branches_total": 36
+      },
+      "CSVException": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "Token": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "CSVParser": {
+        "branches_covered": 93,
+        "branches_total": 96
+      },
+      "CSVParser.Headers": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "CSVParser.Builder": {
+        "branches_covered": 6,
+        "branches_total": 6
+      },
+      "QuoteMode": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "DuplicateHeaderMode": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "Lexer": {
+        "branches_covered": 152,
+        "branches_total": 154
+      },
+      "CSVFormat.Predefined": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "Token.Type": {
+        "branches_covered": 0,
+        "branches_total": 0
+      },
+      "CSVFormat": {
+        "branches_covered": 422,
+        "branches_total": 437
+      },
+      "CloseableUtils": {
+        "branches_covered": 2,
+        "branches_total": 2
+      },
+      "CSVPrinter": {
+        "branches_covered": 51,
+        "branches_total": 51
+      }
+    }
+  },
+  "pit": {
+    "mutations_killed": 889,
+    "mutations_total": 925,
+    "mutation_score": 96.11,
+    "classes": {
+      "CSVFormat": {
+        "mutations_killed": 435,
+        "mutations_total": 448
+      },
+      "CSVParser": {
+        "mutations_killed": 109,
+        "mutations_total": 116
+      },
+      "CSVPrinter": {
+        "mutations_killed": 80,
+        "mutations_total": 81
+      },
+      "CSVRecord": {
+        "mutations_killed": 46,
+        "mutations_total": 46
+      },
+      "CloseableUtils": {
+        "mutations_killed": 6,
+        "mutations_total": 6
+      },
+      "ExtendedBufferedReader": {
+        "mutations_killed": 91,
+        "mutations_total": 94
+      },
+      "Lexer": {
+        "mutations_killed": 120,
+        "mutations_total": 132
+      },
+      "Token": {
+        "mutations_killed": 2,
+        "mutations_total": 2
+      }
+    }
+  },
+  "tests": {
+    "tests": 317,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "combined": 193.79
+}
