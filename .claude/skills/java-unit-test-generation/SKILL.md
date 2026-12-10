@@ -115,7 +115,7 @@ Assertion rules:
 - If a test still fails after two attempts, **delete that test method**.
 - Go on to the next class only when this one is green.
 
-### Step 5: Measure and fill gaps (both parts are required; at most 2 rounds each)
+### Step 5: Measure and fill gaps (both parts are required)
 
 `<skill>` below is this skill's folder (the folder containing this `SKILL.md`).
 
@@ -131,8 +131,18 @@ python3 <skill>/scripts/coverage_gaps.py jacoco target/site/jacoco/jacoco.xml
 
 It prints, per class, the source lines with missed branches and the lines never run. Without Python, open
 `target/site/jacoco/<package>/<Class>.java.html`: lines marked `pc` (partly covered) or `nc` (not covered) are the gaps.
-For each gap, open that source line, write a test that reaches it, or decide it is unreachable (defensive code)
-and move on.
+
+**Work through the list class by class, line by line, and do not stop early.** Large classes usually hide most
+of the gaps, so give them the same care as small ones. For **every** listed line:
+
+1. open the source line and read the condition: which operand or outcome is missing?
+2. write a test that produces exactly that outcome (the input that makes that operand true/false, the `catch`
+   that needs a throwing stub, the loop that needs zero iterations ...);
+3. only if no input through the public or package-private API can reach it, mark it **unreachable** and write
+   it down as `Class:line – reason` (e.g. "default branch of a switch over all enum values").
+
+Rerun 5a after each class or two (up to 3 reruns) until every remaining line in the output is on your
+unreachable list. Each gap closed here raises the score directly.
 
 **5b. Mutation score (PIT).** **Required** whenever `pitest` appears in the build file (or a parent POM it uses).
 Run it at least once after 5a, even if it takes several minutes:
@@ -144,9 +154,27 @@ python3 <skill>/scripts/coverage_gaps.py pit target/pit-reports/mutations.xml
 
 (If `mutations.xml` is somewhere else, `find target -name mutations.xml`.) The script lists `SURVIVED` and
 `NO_COVERAGE` mutants with line, method and description. Go through **every** listed mutant: open the line, and
-add or sharpen an assertion that would fail under that change (see the table in Step 3). Some mutants are
-equivalent (the change does not alter behaviour) and cannot be killed: skip those. Then rerun 5b once to confirm.
-If PIT is not configured, do not add it; instead re-check your assertions against the Step 3 table by hand.
+add or sharpen an assertion that would fail under that change (see the table in Step 3).
+
+**Try before you call a mutant equivalent.** Write at least one test attempt for each survivor; only a mutant
+that still survives a targeted test, or where you can explain why no input changes the result, counts as
+equivalent. Mutants that look harmless are often killable:
+
+- **Removed call** (`flush`, `close`, `unlock`, `clear`, a setter, a listener call): find what the call changes and
+  observe it: call the method a second time, read the state afterwards, use the object from a second thread
+  (with a short timeout), or `verify` the call on a mock or spy.
+- **`hashCode` / arithmetic:** assert that changing each field changes the result, and that equal objects give
+  equal results; for pure calculations, assert the exact value.
+- **Boundary in a loop or index:** inputs whose length is exactly the limit, and limit ± 1.
+- **Returned `null` / empty value that "the caller ignores":** call the method directly (same package) and assert
+  its return value.
+- **`NO_COVERAGE`:** the line is never run: treat it as a branch gap (5a).
+
+Then rerun 5b once to confirm. If PIT is not configured, do not add it; instead re-check your assertions
+against the Step 3 table by hand.
+
+**Measure last.** The numbers you report must come from a run made after your last change to any test file. If
+you change a test after measuring, run 5a (and 5b if configured) again.
 
 ### Step 6: Final check
 
@@ -155,7 +183,8 @@ If PIT is not configured, do not add it; instead re-check your assertions agains
   `BUILD SUCCESS` and report 0 failures and 0 errors. If a checker fails (e.g. a licence header, checkstyle on
   test sources), fix the test files and run it again.
 - Check that no production or build file changed (`git status` if the project is a git repository).
-- Tell the user: classes tested, number of tests added, and the coverage/mutation numbers if you measured them.
+- Tell the user: classes tested, number of tests added, the coverage/mutation numbers from the last measurement,
+  and the unreachable list from 5a.
 
 ## Templates
 
