@@ -61,3 +61,31 @@
 ## Task 3
 - Awarded: 2b
 - Commentary: nice, very explicit structing of the process in the skill; careful about the remark about assumed team size - it should serve only as example, in other projects there may be different important aspects, examples sometimes tend to prevent the LLM from 'thinking' in other directions; a skill replicating the initial session's outputs with less effort from user is basically what we wanted to achieve; for some, skill yielded even better results, but that differs case-to-case; cool that you provide a whole package of extra supplementary materials to the skill; skills can be refined if the quality is not satisfactory; the habit of storing completed (complex) tasks/sessions as skills and reusing them can help you create your own personal toolbox you can rely on
+
+# Week 06 Implementation
+- Awarded: 6b out of 5b
+- Commentary: Breakdown below
+
+## Task 1
+- Awarded: 0.5b
+- Commentary: CLI commands are the most reasonable option here, so nice; .git removal is a thoughtful extra step
+
+## Task 2
+- Awarded: 1b
+- Commentary: AST aware chunking is a very fitting choice here; you went extra by handling each code unit specifically, that is super cool-> it possibly enables 'stratified' retrieval - for each query, we'd retrieve e.g. 2 module records, 3 class records, 5 method records etc.; however, you do not consider non-code files and how to handle them; handling non-code files might also give you a strategy to consider for a question not postulated in you report - what to do about huge chunks? do we need to do something about them or are they okay? 
+
+## Task 3
+- Awarded: 2b
+- Commentary: using an embedder model is exactly what we hoped to see here; you again went an extra mile by comparing the embedder models, very cool; the comparison metric is debatable - you aimed for chunks from target class/tests, however such a thing is easily performed by deterministic code analysis, whereas similarity-based vector retrieval enables providing seemingly irrelevant code that may help enforce repository-level consistency; validity of your metric depends on what purpose/question it serves - if we want to optimize vector-based retrieval to be as close as possible to results of deterministic analysis, then this is great, but if we want to retrieve chunks that would not be found deterministically to enrich and vary the context the LLM works, then this metric defeats such purpose; npz is a nice choice (better than plain JSON), but actually trying out a vector database would have been more interesting
+
+## Task 4
+- Awarded: 0.5b
+- Commentary: cosine for vector similarity is the default, but usually also the best, so nice; cool that you highlight the need for same model - I consider this a no-brainer, but it might not be obvious to everyone, so I appreciate the explicitness about this
+
+## Task 5
+- Awarded: 1b
+- Commentary: nice that the pipeline worked for most cases; great that you not only identify the failing cases, but also qualities of the pipeline that cause them
+
+## Bonus 1
+- Awarded: 1b
+- Commentary: great remarks, deterministic dependency retrieval would be certainly more exact than embeddings; embeddings serve better as 'fuzzy' context, I consider their possible upside to be that they try to enforce some repository-level consistency; tracking link chunks and the feedback loop are a nice touch; great that you discuss budget awareness - especially combo of huge repository and high-level function (that eventually spans to entire repository with its dependencies) might break such pipeline
