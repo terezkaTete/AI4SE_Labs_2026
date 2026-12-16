@@ -89,3 +89,37 @@
 ## Bonus 1
 - Awarded: 1b
 - Commentary: great remarks, deterministic dependency retrieval would be certainly more exact than embeddings; embeddings serve better as 'fuzzy' context, I consider their possible upside to be that they try to enforce some repository-level consistency; tracking link chunks and the feedback loop are a nice touch; great that you discuss budget awareness - especially combo of huge repository and high-level function (that eventually spans to entire repository with its dependencies) might break such pipeline
+
+# Week 08 Dissecting
+- Awarded: 6b out of 5b
+- Commentary: task 3 - note that you can also ask it in prompt to create agents.md if you want it to be read by other harnesses; task 8 - hope the rule creation and its invocation were in separate sessions; task 10 - cool visualisation, nice that your workplace uses Mistral - is that a local deployment, perhaps motivated by it being open-weight and transparent about its data, and potential best compliance with EU AI Act? Also nice that you cross-check complex tasks across models - would love to hear how orchestrate that, cautionary tale: I had multiple models review and modify a paper submission I was preparing - for whatever reason, it cut off each referenced paper title in half, so everyone had thought I fully generated the content and that the references were hallucinated
+
+## Task 1 - System prompt
+- Awarded: 0.5b
+
+## Task 2 - Slash command
+- Awarded: 0.5b
+
+## Task 3 - AGENTS.md
+- Awarded: 0.5b
+
+## Task 4 - Profile / mode
+- Awarded: 0.5b
+
+## Task 5 - Skill
+- Awarded: 0.5b
+
+## Task 6 - Subagents
+- Awarded: 0.5b
+
+## Task 7 - MCP tools
+- Awarded: 0.5b
+
+## Task 8 - Rules
+- Awarded: 0.5b
+
+## Task 9 - Stored configuration
+- Awarded: 1b
+
+## Task 10 - Bonus: typical LLM workflow
+- Awarded: 1b
